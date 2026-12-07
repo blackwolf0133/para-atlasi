@@ -1,6 +1,6 @@
-"""KİM HAKLI? (eski @para_atlasi) - günlük otomasyon (24 Kasım). Günlük hayattan bir anlaşmazlık, ortada
-"Kim haklı? A mı B mi?" oylaması, sonda kanuna dayalı doğru cevap. Motor Kaç Saniyen Var?'dan uyarlandı;
-A/B dal sistemi (N02A/N02B) kodda duruyor ama bu kanalda kullanılmıyor (her bölüm tek video)."""
+"""KİM HAKLI? - günlük otomasyon (8 Aralık 2026 yeni format): "iki kader, tek ekran". Üstte A, altta B çöp adam,
+sayaç, kapanış sözü, "Sen hangisisin?" yorum kancası. Video kader/uret.py ile kodla çizilir (yapay zekâ görsel yok).
+Eski hukuk/dava formatı arsiv_hukuk/ klasöründe. Paylaşım saati: kanal/slotlar.txt (her sabah 06:45)."""
 import argparse
 import datetime as dt
 import saat_kapisi
@@ -12,7 +12,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(ROOT, "state", "posted.json")
-AI_NOTE = "Canlandırmadır; görseller ve ses yapay zekâ ile üretildi. Bilgiler mevzuata dayanır, hukuki danışmanlık değildir."
+AI_NOTE = "Animasyon yapay zekâ ile üretildi. Anlatılanlar genel bir benzetmedir; finansal ya da hukuki tavsiye değildir."
 
 
 import time as _t
@@ -80,7 +80,7 @@ def cmd_pick_prepare(_):
         set_output("rest", " ".join(forced[1:]))
         return
     ready = ready_ids()
-    ahead = int(os.environ.get("AHEAD", "6"))  # 14 Kasım: günde 3 paylaşım -> 2 günlük stok
+    ahead = int(os.environ.get("AHEAD", "4"))  # 14 Kasım: günde 3 paylaşım -> 2 günlük stok
     q = queue()
     if sum(1 for _, ep in q if ep["id"] in ready) >= ahead:
         print(f"Önceden hazır {ahead} bölüm var, yeni üretim gerekmiyor.")
@@ -155,18 +155,20 @@ def dal_sec(q):
     return secilen
 
 
+def tr_baslik(s):
+    """Türkçe doğru büyük/küçük harf ('TEMİZLENEN' -> 'Temizlenen'); str.title() İ harfini bozar."""
+    out = []
+    for w in s.split():
+        alt = w.replace("İ", "i").replace("I", "ı").lower()
+        ilk = alt[0].replace("i", "İ").replace("ı", "I").upper()
+        out.append(ilk + alt[1:])
+    return " ".join(out)
+
+
 def caption(ep):
-    ek = ""
-    if ep.get("secim") and ep.get("dogru"):
-        ek = (f"\n\nSence kim haklı?\nA) {ep['secim']['A']}\nB) {ep['secim']['B']}\n"
-              "Cevabı izlemeden yorumlara A ya da B yaz 👇")
-        if ep["dogru"].get("kaynak"):
-            ek += f"\n\nKaynak: {ep['dogru']['kaynak']}"
-    elif ep.get("secim"):
-        ek = (f"\n\nSen olsan ne yapardın?\nA) {ep['secim']['A']}\nB) {ep['secim']['B']}\n"
-              "Yorumlara A ya da B yaz 👇")
-    from engine import muzik_sec
-    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n{muzik_sec.kredi(ep)}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    A, B = tr_baslik(ep["A"]["ad"]), tr_baslik(ep["B"]["ad"])
+    ek = f"\n\nSen hangisisin?\nA) {A}\nB) {B}\nYorumlara A ya da B yaz, birine gönder 👇"
+    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 
 def cmd_caption(a):

@@ -1,0 +1,207 @@
+{
+ "title": "Taksitle alan mı, biriktirip alan mı?",
+ "kanca": [
+  "Aynı telefonu",
+  "almak istediler."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "AY",
+  "bas": 1,
+  "son": 36,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "TAKSİTLİ",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.0
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.35
+    ],
+    "yuz": "sevinc"
+   },
+   {
+    "t": [
+     6.0,
+     14.5
+    ],
+    "poz": "it",
+    "p": [
+     0.35,
+     0.5
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.5,
+     0.5
+    ],
+    "yuz": "uzgun",
+    "balon": "Hâlâ ödüyorum"
+   }
+  ],
+  "deger": {
+   "etiket": "BORÇ",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6,
+     30000
+    ],
+    [
+     14.5,
+     64000
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "BİRİKTİREN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "ELİNDEKİ",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     42000
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı telefon. Aynı maaş."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri hemen aldı.|Biri biriktirmeye başladı."
+  ],
+  [
+   6.8,
+   10.3,
+   "Biri taksit taşıyor."
+  ],
+  [
+   10.8,
+   14.3,
+   "Biri sadece yürüyor."
+  ],
+  [
+   14.8,
+   18.0,
+   "36. ay."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Önce alan ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "sonra öder.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Önce biriktiren ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "sonra alır.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı telefon, aynı maaş. Biri taksitle aldı, biri biriktirip aldı. Sen hangisisin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#taksit",
+  "#birikim",
+  "#sözler",
+  "#reels"
+ ],
+ "id": "106"
+}

@@ -1,0 +1,245 @@
+{
+ "id": "102",
+ "title": "Harcayan mı, biriktiren mi?",
+ "kanca": [
+  "Aynı maaşla",
+  "başladılar."
+ ],
+ "sure": 26.0,
+ "sayac": {
+  "etiket": "YAŞ",
+  "bas": 25,
+  "son": 60,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "HARCAYAN",
+  "para_yigini": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.4
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "sevinc"
+   },
+   {
+    "t": [
+     6.4,
+     10.4
+    ],
+    "poz": "yuru",
+    "p": [
+     0.3,
+     0.38
+    ],
+    "yuz": "duz"
+   },
+   {
+    "t": [
+     10.4,
+     14.5
+    ],
+    "poz": "cok",
+    "p": [
+     0.38,
+     0.38
+    ],
+    "yuz": "uzgun",
+    "balon": "Maaş nerede?"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.38,
+     0.38
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "BAKİYE",
+   "on": "₺",
+   "maks": 60000,
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     7,
+     18000
+    ],
+    [
+     10.4,
+     4000
+    ],
+    [
+     14.5,
+     150
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "BİRİKTİREN",
+  "kutla": true,
+  "para_yigini": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     11.6
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.5
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     11.6,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.5,
+     1.0
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "BAKİYE",
+   "on": "₺",
+   "maks": 2400000,
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6,
+     60000
+    ],
+    [
+     10,
+     380000
+    ],
+    [
+     12.5,
+     1100000
+    ],
+    [
+     14.5,
+     2400000
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı maaş. Aynı yaş."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri her ay harcıyor.|Biri biraz ayırıyor."
+  ],
+  [
+   6.8,
+   10.2,
+   "Yıllar geçiyor."
+  ],
+  [
+   10.6,
+   14.3,
+   "Biri hâlâ maaşı bekliyor."
+  ],
+  [
+   14.8,
+   18.0,
+   "60 yaşında."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Zenginlik",
+     "n"
+    ]
+   ],
+   [
+    [
+     "kazandığın değil,",
+     "a"
+    ]
+   ],
+   [
+    [
+     "tuttuğundur.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı maaş, aynı yaş. Biri harcadı, biri biriktirdi. Sen hangisisin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#para",
+  "#birikim",
+  "#sözler",
+  "#reels"
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "title": "Yolu açılan çocuk mu, yolu açan çocuk mu?",
+ "kanca": [
+  "Anne baba yolu",
+  "temizledi."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YAŞ",
+  "bas": 5,
+  "son": 25,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "YOLU TEMİZLENEN",
+  "engeller": [
+   [
+    0.7,
+    1000000000.0,
+    13.0
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     10.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.62
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     10.5,
+     12.3
+    ],
+    "poz": "yuru",
+    "p": [
+     0.62,
+     0.66
+    ],
+    "yuz": "duz"
+   },
+   {
+    "t": [
+     12.3,
+     13.6
+    ],
+    "poz": "dus",
+    "p": [
+     0.66,
+     0.66
+    ]
+   },
+   {
+    "t": [
+     13.6,
+     14.5
+    ],
+    "poz": "cok",
+    "p": [
+     0.66,
+     0.66
+    ],
+    "yuz": "uzgun",
+    "balon": "Ben nasıl yapacağım?"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.66,
+     0.66
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "ÖZGÜVEN",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     40
+    ],
+    [
+     10.5,
+     75
+    ],
+    [
+     12.8,
+     60
+    ],
+    [
+     14.5,
+     15
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "ENGELİ AŞAN",
+  "kutla": true,
+  "engeller": [
+   [
+    0.27,
+    6.4
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.2
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.2
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.2,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     10.4
+    ],
+    "poz": "it",
+    "p": [
+     0.2,
+     0.55
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     10.4,
+     11.6
+    ],
+    "poz": "dus",
+    "p": [
+     0.55,
+     0.55
+    ]
+   },
+   {
+    "t": [
+     11.6,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.55,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "ÖZGÜVEN",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     30
+    ],
+    [
+     6,
+     20
+    ],
+    [
+     10,
+     55
+    ],
+    [
+     11.6,
+     45
+    ],
+    [
+     14.5,
+     95
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı çocuk. Farklı yetişme."
+  ],
+  [
+   3.0,
+   6.5,
+   "Birinin yolu hep temiz.|Biri her engele çarpıyor."
+  ],
+  [
+   7.0,
+   10.3,
+   "Biri düştü, kalktı."
+  ],
+  [
+   10.8,
+   14.3,
+   "Biri ilk engelde şaşırdı."
+  ],
+  [
+   14.8,
+   18.0,
+   "25 yaşında."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Engeli kaldıran ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "rahat ettirir,",
+     "a"
+    ]
+   ],
+   [
+    [
+     "aşmayı öğreten ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "güçlendirir.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı çocuk, farklı yetişme. Biri hiç düşmedi, biri her düştüğünde kalktı. Sen hangisini seçerdin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#ebeveynlik",
+  "#çocukyetiştirmek",
+  "#sözler",
+  "#reels"
+ ],
+ "id": "103"
+}

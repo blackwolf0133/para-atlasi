@@ -1,0 +1,311 @@
+{
+ "title": "Pes eden mi, devam eden mi?",
+ "kanca": [
+  "İkisi de",
+  "aynı yerde düştü."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "DENEME",
+  "bas": 1,
+  "son": 10,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "PES EDEN",
+  "engeller": [
+   [
+    0.25,
+    1000000000.0
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.2
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.15
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.2,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.15,
+     0.15
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     10.5
+    ],
+    "poz": "otur",
+    "p": [
+     0.15,
+     0.15
+    ],
+    "yuz": "uzgun",
+    "balon": "Bana göre değil"
+   },
+   {
+    "t": [
+     10.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.15,
+     0.15
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "İLERLEME",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     5.2,
+     15
+    ],
+    [
+     14.5,
+     15
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "DEVAM EDEN",
+  "kutla": true,
+  "engeller": [
+   [
+    0.25,
+    6.4
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.2
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.15
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.2,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.15,
+     0.15
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     9.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0.15,
+     0.4
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     9.0,
+     10.2
+    ],
+    "poz": "dus",
+    "p": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "t": [
+     10.2,
+     11.4
+    ],
+    "poz": "yuru",
+    "p": [
+     0.4,
+     0.62
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     11.4,
+     12.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.62,
+     0.62
+    ]
+   },
+   {
+    "t": [
+     12.4,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.62,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "İLERLEME",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     5.2,
+     15
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     12.4,
+     62
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı engel. Aynı düşüş."
+  ],
+  [
+   3.0,
+   6.3,
+   "İkisi de ilk engelde düştü."
+  ],
+  [
+   6.8,
+   10.3,
+   "Biri oturdu.|Biri kalktı."
+  ],
+  [
+   10.8,
+   14.3,
+   "Biri üç kez daha düştü."
+  ],
+  [
+   14.8,
+   18.0,
+   "10. deneme."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Düşmek ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "herkesin hikâyesi.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Kalkmak ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "seçimin.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı engel, aynı düşüş. Biri oturdu, biri kalktı. Sen hangisisin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#motivasyon",
+  "#pesetme",
+  "#sözler",
+  "#reels"
+ ],
+ "id": "105"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "101",
+ "title": "Düşünen mi, yapan mı?",
+ "kanca": [
+  "Aynı hayal.",
+  "Aynı gün."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 100,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "DÜŞÜNEN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.5
+    ],
+    "poz": "dusun",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Hazır değilim"
+   },
+   {
+    "t": [
+     6.5,
+     10.5
+    ],
+    "poz": "dusun",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Önce plan lazım"
+   },
+   {
+    "t": [
+     10.5,
+     14.5
+    ],
+    "poz": "otur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "uzgun",
+    "balon": "Çok geç oldu"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "DENEME",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     0
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "YAPAN",
+  "kutla": true,
+  "engeller": [
+   [
+    0.27,
+    6.4
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.2
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.2
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.2,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     10.4
+    ],
+    "poz": "it",
+    "p": [
+     0.2,
+     0.55
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     10.4,
+     11.6
+    ],
+    "poz": "dus",
+    "p": [
+     0.55,
+     0.55
+    ]
+   },
+   {
+    "t": [
+     11.6,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.55,
+     1.0
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "DENEME",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı başlangıç."
+  ],
+  [
+   3.0,
+   6.2,
+   "Biri plan yapıyor.|Biri yola çıktı."
+  ],
+  [
+   6.6,
+   10.2,
+   "Biri tökezledi.|Ama durmadı."
+  ],
+  [
+   10.6,
+   14.3,
+   "Biri hâlâ hazır değil."
+  ],
+  [
+   14.8,
+   18.0,
+   "100. gün."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Planı bekleyen ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yerinde kalır.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Eksik başlayan ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yol alır.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı hayal, aynı gün. Biri bekledi, biri başladı. Sen hangisisin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#motivasyon",
+  "#hayat",
+  "#sözler",
+  "#reels"
+ ]
+}

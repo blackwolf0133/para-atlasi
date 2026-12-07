@@ -1,0 +1,220 @@
+{
+ "title": "Çok çalışan mı, doğru çalışan mı?",
+ "kanca": [
+  "İkisi de",
+  "sabahtan akşama çalıştı."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YIL",
+  "bas": 1,
+  "son": 10,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "ÇOK ÇALIŞAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     14.5
+    ],
+    "poz": "it",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "uzgun",
+    "balon": "Neden yetişemedim?"
+   }
+  ],
+  "deger": {
+   "etiket": "KAZANÇ",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     38000
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "DOĞRU ÇALIŞAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.0
+    ],
+    "poz": "dusun",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Önce yöntem"
+   },
+   {
+    "t": [
+     6.0,
+     6.4
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     6.4,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "KAZANÇ",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.4,
+     0
+    ],
+    [
+     14.5,
+     410000
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı iş. Aynı mesai."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri hemen çalışmaya başladı.|Biri önce düşündü."
+  ],
+  [
+   6.8,
+   10.3,
+   "Biri kayayı itiyor."
+  ],
+  [
+   10.8,
+   14.3,
+   "Biri çoktan yolda."
+  ],
+  [
+   14.8,
+   18.0,
+   "10. yıl."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Çok çalışmak ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yorar.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Doğru çalışmak ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "ilerletir.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı iş, aynı mesai. Biri hep çalıştı, biri önce yöntemini bulup çalıştı. Sen hangisisin?",
+ "hashtags": [
+  "#kimhaklı",
+  "#kariyer",
+  "#çalışmahayatı",
+  "#sözler",
+  "#reels"
+ ],
+ "id": "104"
+}
