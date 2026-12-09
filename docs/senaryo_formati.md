@@ -4,7 +4,7 @@ Her bölüm `episodes/<id>_<slug>.json`; id 3 haneli ve artan (101, 102 ...). Do
 Süre 25-27 sn: 0-2.6 kanca, 2.8-14.5 sayaç + iki şerit, 14.5-18 final değerleri, 18.4+ kapanış sözü ve CTA.
 
 ## Alanlar
-- `id`, `title`, `caption` (kanca + durum; soru sorma, A/B yok — sonuna "birine gönder" satırını ve etiketleri robot ekler), `hashtags` (5, ilki #kimhaklı).
+- `id`, `title`, `caption` (kanca + durum; soru sorma, A/B yok — sonuna "birine gönder" satırını ve etiketleri robot ekler), `hashtags` (4-5 KONUYA ÖZEL etiket; #keşfet #reels #viral gibi genelleri robot ekler).
 - `kanca`: 2 kısa satır (ekranda ilk 2.6 sn). Herkesin kendini bulacağı an: "Aynı maaşla / başladılar."
 - `sure`: 26-27. `sayac`: `{"etiket":"GÜN|YAŞ|AY|YIL|DENEME","bas":..,"son":..,"t":[2.8,14.5]}`.
 - `A`, `B` (iki şerit): `ad` (BÜYÜK HARF, ≤ 14 harf), `parca` (zaman dilimleri), `deger` (şerit altı sayaç), isteğe `engeller`, `kutla`, `para_yigini`.

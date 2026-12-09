@@ -2,7 +2,7 @@
 
 "İki kader, tek ekran": aynı noktadan başlayan iki çöp adam (A kırmızı, B mavi), üstte sayaç (GÜN / YAŞ / AY...),
 her şeritte değer (bakiye, özgüven...), sonda tek cümlelik iki renkli söz ve "Sen hangisisin?" yorum kancası.
-Her sabah **06:45**'te (TR) bir Reel + hikâye paylaşılır.
+Her sabah **07:15**'te (TR) bir Reel + hikâye paylaşılır.
 
 - Video: `kader/uret.py` (pycairo, 1080x1920, 30 fps). Ses: kodla üretilen müzik + efektler, konuşma yok. Yazı: Poppins Bold (OFL).
 - Kuyruk: `episodes/*.json` (format: `docs/senaryo_formati.md`). Paylaşılanlar `state/posted.json`.

@@ -165,9 +165,21 @@ def tr_baslik(s):
     return " ".join(out)
 
 
+ONE_CIKAR = ["#keşfet", "#reels", "#keşfetbeniöneçıkar", "#viral", "#kimhaklı"]
+
+
+def etiketler(ep):
+    """Konu etiketleri (bölümden) + Reels'i öne çıkaran genel etiketler; tekrarsız, en çok 10."""
+    out = []
+    for h in list(ep.get("hashtags", [])) + ONE_CIKAR:
+        if h.lower() not in [x.lower() for x in out]:
+            out.append(h)
+    return " ".join(out[:10])
+
+
 def caption(ep):
     ek = "\n\nBunu görmesi gereken birine gönder 👇"
-    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{etiketler(ep)}"
 
 
 def cmd_caption(a):
