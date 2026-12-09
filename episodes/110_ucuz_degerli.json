@@ -1,0 +1,224 @@
+{
+ "id": "110",
+ "title": "Ucuz satan mı, değerli satan mı?",
+ "kanca": [
+  "Aynı sokakta",
+  "tezgâh açtılar."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 30,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "UCUZ SATAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     9.5
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.6
+    ],
+    "yuz": "sevinc",
+    "balon": "Herkes bana geliyor"
+   },
+   {
+    "t": [
+     9.5,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.6,
+     0.75
+    ],
+    "yuz": "kizgin",
+    "balon": "Yetişemiyorum"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.75,
+     0.75
+    ],
+    "yuz": "uzgun",
+    "balon": "Bu kadar mı?"
+   }
+  ],
+  "deger": {
+   "etiket": "KÂR",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     27000
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "DEĞERLİ SATAN",
+  "kutla": true,
+  "para_yigini": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     8.0
+    ],
+    "poz": "dusun",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Az ama iyi"
+   },
+   {
+    "t": [
+     8.0,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "KÂR",
+   "on": "₺",
+   "maks": 40000,
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     8.0,
+     6000
+    ],
+    [
+     14.5,
+     33750
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı ürün. Aynı sokak."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri 20 liraya sattı.|Biri 50 liraya."
+  ],
+  [
+   6.8,
+   10.3,
+   "Birinin önünde kuyruk vardı."
+  ],
+  [
+   10.8,
+   14.3,
+   "Diğeri daha az sattı."
+  ],
+  [
+   14.8,
+   18.0,
+   "Ay sonu hesap."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Çok satmak",
+     "a"
+    ]
+   ],
+   [
+    [
+     "kazanmak değil.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Ne kaldığına",
+     "b"
+    ]
+   ],
+   [
+    [
+     "bak.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı ürün, aynı sokak. Biri 20 liraya çok sattı, biri 50 liraya az sattı. Ay sonunda hesap ortaya çıktı.",
+ "hashtags": [
+  "#kimhaklı",
+  "#esnaf",
+  "#ticaret",
+  "#sözler",
+  "#reels"
+ ]
+}

@@ -469,6 +469,9 @@ def dusunce(c, x, y, s, t, alpha=1.0, boyut=34):
         c.fill()
     gen = max(150, olc(c, s, boyut) + 50)
     bx, by = 62, -100
+    if x + bx + gen > 990:  # panel sağına taşmasın: balonu kafanın üstüne/soluna kaydır
+        bx = max(-gen + 40, 990 - x - gen)
+        by = -150
     yuvarlak_dikdortgen(c, bx, by, gen, 76, 38)
     c.set_source_rgba(*KOYU, alpha)
     c.set_line_width(8)

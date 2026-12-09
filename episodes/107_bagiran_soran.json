@@ -1,0 +1,244 @@
+{
+ "id": "107",
+ "title": "Bağıran anne mi, soran anne mi?",
+ "kanca": [
+  "Aynı hatayı",
+  "yaptı iki çocuk."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YAŞ",
+  "bas": 6,
+  "son": 30,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "BAĞIRILAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "sasirmis"
+   },
+   {
+    "t": [
+     2.8,
+     5.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.2
+    ],
+    "yuz": "uzgun"
+   },
+   {
+    "t": [
+     5.5,
+     7.5
+    ],
+    "poz": "dus",
+    "p": [
+     0.2,
+     0.2
+    ],
+    "yuz": "uzgun"
+   },
+   {
+    "t": [
+     7.5,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.2,
+     0.55
+    ],
+    "yuz": "duz",
+    "balon": "Anlatırsam kızar"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.55,
+     0.55
+    ],
+    "yuz": "uzgun",
+    "balon": "Kimseye söylemem"
+   }
+  ],
+  "deger": {
+   "etiket": "ANNESİNE ANLATTIĞI",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     0
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "SORULAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "sasirmis"
+   },
+   {
+    "t": [
+     2.8,
+     5.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.2
+    ],
+    "yuz": "uzgun"
+   },
+   {
+    "t": [
+     5.5,
+     7.5
+    ],
+    "poz": "dus",
+    "p": [
+     0.2,
+     0.2
+    ],
+    "yuz": "uzgun"
+   },
+   {
+    "t": [
+     7.5,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.2,
+     1
+    ],
+    "yuz": "gulumse",
+    "balon": "Anneme sorarım"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ],
+    "yuz": "sevinc"
+   }
+  ],
+  "deger": {
+   "etiket": "ANNESİNE ANLATTIĞI",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     7.5,
+     3
+    ],
+    [
+     14.5,
+     214
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Bardak kırıldı. İkisi de 6 yaşında."
+  ],
+  [
+   3.0,
+   5.4,
+   "Birine bağırdılar.|Birine ne oldu diye sordular."
+  ],
+  [
+   5.8,
+   9.8,
+   "İkisi de yine hata yaptı."
+  ],
+  [
+   10.2,
+   14.3,
+   "Biri saklamayı öğrendi.|Biri anlatmayı."
+  ],
+  [
+   14.8,
+   18.0,
+   "30 yaşında."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Çocuklar hata",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yapmayı bırakmaz.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Anlatmayı ",
+     "n"
+    ],
+    [
+     "bırakır.",
+     "a"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı kırık bardak. Birine bağırdılar, birine ne olduğunu sordular. Yıllar sonra biri hâlâ her şeyi saklıyor.",
+ "hashtags": [
+  "#kimhaklı",
+  "#ebeveynlik",
+  "#annelik",
+  "#çocukyetiştirmek",
+  "#reels"
+ ]
+}

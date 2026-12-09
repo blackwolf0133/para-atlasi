@@ -1,0 +1,213 @@
+{
+ "id": "111",
+ "title": "Erteleyen mi, başlayan mı?",
+ "kanca": [
+  "Aynı işin",
+  "son günü yaklaşıyordu."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 14,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "ERTELEYEN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     10.5
+    ],
+    "poz": "otur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "gulumse",
+    "balon": "Yarın başlarım"
+   },
+   {
+    "t": [
+     10.5,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.4
+    ],
+    "yuz": "sasirmis",
+    "balon": "Yetişmiyor!"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.4,
+     0.4
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "BİTEN İŞ",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     10.5,
+     0
+    ],
+    [
+     14.5,
+     40
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "BAŞLAYAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "duz",
+    "balon": "Günde biraz"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "BİTEN İŞ",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı ödev. 14 gün süre."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri yarına bıraktı.|Biri bugün başladı."
+  ],
+  [
+   6.8,
+   10.3,
+   "Yarın hep yarındı."
+  ],
+  [
+   10.8,
+   14.3,
+   "Son gün panik geldi."
+  ],
+  [
+   14.8,
+   18.0,
+   "Teslim günü."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Yarın",
+     "a"
+    ]
+   ],
+   [
+    [
+     "hiç gelmeyen",
+     "n"
+    ]
+   ],
+   [
+    [
+     "bir gündür.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Bugün ",
+     "b"
+    ],
+    [
+     "başla.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı iş, aynı süre. Biri hep yarın dedi, biri her gün biraz yaptı. Teslim günü geldi.",
+ "hashtags": [
+  "#kimhaklı",
+  "#erteleme",
+  "#motivasyon",
+  "#sözler",
+  "#reels"
+ ]
+}

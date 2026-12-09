@@ -1,0 +1,245 @@
+{
+ "id": "108",
+ "title": "Yalnız mı, birlikte mi?",
+ "kanca": [
+  "Aynı yükü",
+  "taşımaya başladılar."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YIL",
+  "bas": 1,
+  "son": 10,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "YALNIZ",
+  "engeller": [
+   [
+    0.5,
+    30
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.5
+    ],
+    "poz": "it",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "kizgin",
+    "balon": "Kimseye ihtiyacım yok"
+   },
+   {
+    "t": [
+     6.5,
+     14.5
+    ],
+    "poz": "it",
+    "p": [
+     0.3,
+     0.42
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.42,
+     0.42
+    ],
+    "yuz": "uzgun",
+    "balon": "Çok yoruldum"
+   }
+  ],
+  "deger": {
+   "etiket": "TAŞINAN YOL",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.5,
+     30
+    ],
+    [
+     14.5,
+     42
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "BİRLİKTE",
+  "kutla": true,
+  "engeller": [
+   [
+    0.5,
+    7.0
+   ]
+  ],
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.5
+    ],
+    "poz": "it",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "duz",
+    "balon": "Yardım eder misin?"
+   },
+   {
+    "t": [
+     6.5,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.3,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "TAŞINAN YOL",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.5,
+     30
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı hayat. Aynı ağır taş."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri tek başına itti.|Biri yardım istedi."
+  ],
+  [
+   6.8,
+   10.3,
+   "Yardım istemek|zayıflık değildi."
+  ],
+  [
+   10.8,
+   14.3,
+   "Taş bölününce hafifledi."
+  ],
+  [
+   14.8,
+   18.0,
+   "10 yıl sonra."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Yalnız ",
+     "a"
+    ],
+    [
+     "olan",
+     "n"
+    ]
+   ],
+   [
+    [
+     "duvar örer.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Birlikte ",
+     "b"
+    ],
+    [
+     "olan",
+     "n"
+    ]
+   ],
+   [
+    [
+     "ev kurar.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı ağır taş. Biri tek başına itmeye çalıştı, biri yardım istedi. 10 yıl sonra kim nerede?",
+ "hashtags": [
+  "#kimhaklı",
+  "#birlikte",
+  "#aile",
+  "#sözler",
+  "#reels"
+ ]
+}

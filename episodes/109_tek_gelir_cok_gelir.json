@@ -1,0 +1,260 @@
+{
+ "id": "109",
+ "title": "Tek gelir mi, çok gelir mi?",
+ "kanca": [
+  "Aynı maaşla",
+  "işe başladılar."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "AY",
+  "bas": 1,
+  "son": 24,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "TEK GELİR",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     9.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.5
+    ],
+    "yuz": "gulumse",
+    "balon": "Maaşım yeter"
+   },
+   {
+    "t": [
+     9.0,
+     11.0
+    ],
+    "poz": "dus",
+    "p": [
+     0.5,
+     0.5
+    ],
+    "yuz": "sasirmis"
+   },
+   {
+    "t": [
+     11.0,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.5,
+     0.5
+    ],
+    "yuz": "uzgun",
+    "balon": "İşten çıkarıldım"
+   }
+  ],
+  "deger": {
+   "etiket": "KASA",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     9.0,
+     18000
+    ],
+    [
+     11.0,
+     18000
+    ],
+    [
+     14.5,
+     1200
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "ÇOK GELİR",
+  "kutla": true,
+  "para_yigini": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     9.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.5
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Akşamları ek iş"
+   },
+   {
+    "t": [
+     9.0,
+     11.0
+    ],
+    "poz": "dus",
+    "p": [
+     0.5,
+     0.5
+    ],
+    "yuz": "sasirmis"
+   },
+   {
+    "t": [
+     11.0,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.5,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "KASA",
+   "on": "₺",
+   "maks": 160000,
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     9.0,
+     62000
+    ],
+    [
+     11.0,
+     48000
+    ],
+    [
+     14.5,
+     148000
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı maaş. Aynı şirket."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri maaşla yetindi.|Biri ikinci bir yol açtı."
+  ],
+  [
+   6.8,
+   8.8,
+   "Sonra bir gün..."
+  ],
+  [
+   9.2,
+   11.0,
+   "Şirket küçüldü.|İkisi de işten çıktı."
+  ],
+  [
+   11.4,
+   14.3,
+   "Biri sıfırlandı.|Biri yoluna devam etti."
+  ],
+  [
+   14.8,
+   18.0,
+   "24. ay."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Tek ipe ",
+     "a"
+    ],
+    [
+     "tutunan",
+     "n"
+    ]
+   ],
+   [
+    [
+     "ip kopunca düşer.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Çok ipe ",
+     "b"
+    ],
+    [
+     "tutunan",
+     "n"
+    ]
+   ],
+   [
+    [
+     "sallanır, düşmez.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı maaş, aynı şirket. Biri maaşla yetindi, biri akşamları ikinci bir yol açtı. Sonra şirket küçüldü.",
+ "hashtags": [
+  "#kimhaklı",
+  "#ekgelir",
+  "#para",
+  "#sözler",
+  "#reels"
+ ]
+}
