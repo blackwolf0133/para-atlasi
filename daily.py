@@ -1,5 +1,5 @@
 """KİM HAKLI? - günlük otomasyon (8 Aralık 2026 yeni format): "iki kader, tek ekran". Üstte A, altta B çöp adam,
-sayaç, kapanış sözü, "Sen hangisisin?" yorum kancası. Video kader/uret.py ile kodla çizilir (yapay zekâ görsel yok).
+sayaç, kapanış sözü, sonda "birine gönder" çağrısı. Video kader/uret.py ile kodla çizilir (yapay zekâ görsel yok).
 Eski hukuk/dava formatı arsiv_hukuk/ klasöründe. Paylaşım saati: kanal/slotlar.txt (her sabah 06:45)."""
 import argparse
 import datetime as dt
@@ -166,8 +166,7 @@ def tr_baslik(s):
 
 
 def caption(ep):
-    A, B = tr_baslik(ep["A"]["ad"]), tr_baslik(ep["B"]["ad"])
-    ek = f"\n\nSen hangisisin?\nA) {A}\nB) {B}\nYorumlara A ya da B yaz, birine gönder 👇"
+    ek = "\n\nBunu görmesi gereken birine gönder 👇"
     return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 

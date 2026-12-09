@@ -148,7 +148,7 @@ def lane_ciz(c, ad, L, t, ep):
     # rozet
     pop = ease((t - (0.45 if ad == "A" else 0.7)) / 0.3)
     if pop > 0:
-        etiket(c, f"{ad}  {L['ad']}", PX + 28, y0 + 24, renk, 34, olcek=0.6 + 0.4 * pop, alpha=min(1, pop * 2))
+        etiket(c, f"{L['ad']}", PX + 28, y0 + 24, renk, 34, olcek=0.6 + 0.4 * pop, alpha=min(1, pop * 2))
     # değer (zemin çizgisinin altındaki boş şeritte)
     if "deger" in L and t > 2.2:
         d = L["deger"]
@@ -229,15 +229,8 @@ def kapanis(c, ep, t):
     ct = t0 + 0.5 + n * 0.7 + 0.9
     ca = ease((t - ct) / 0.5)
     if ca > 0:
-        metin(c, "SEN HANGİSİSİN?", W / 2, 1210, 84, BEYAZ, alpha=ca, golge=3)
-        wa = etiket(c, f"A  {ep['A']['ad']}", 0, -300, RENK_A, 40, alpha=0)  # ölçü için
-        wb = etiket(c, f"B  {ep['B']['ad']}", 0, -300, RENK_B, 40, alpha=0)
-        top = wa + wb + 40
-        yy = 1275 + (1 - ca) * 20
-        etiket(c, f"A  {ep['A']['ad']}", W / 2 - top / 2, yy, RENK_A, 40, alpha=ca)
-        etiket(c, f"B  {ep['B']['ad']}", W / 2 - top / 2 + wa + 40, yy, RENK_B, 40, alpha=ca)
-        metin(c, "Yorumlara A ya da B yaz", W / 2, 1480, 40, (0.8, 0.83, 0.9), alpha=ca)
-        metin(c, "Birine gönder, kim haklı görelim", W / 2, 1540, 40, (0.8, 0.83, 0.9), alpha=ca)
+        metin(c, "BUNU GÖRMESİ GEREKEN", W / 2, 1250, 64, BEYAZ, alpha=ca, golge=3)
+        metin(c, "BİRİNE GÖNDER", W / 2, 1330, 64, ALTIN, alpha=ca, golge=3)
         metin(c, "@kim.hakli.tr", W / 2, 1700, 44, ALTIN, alpha=ca, aralik=2)
 
 
