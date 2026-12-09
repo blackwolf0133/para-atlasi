@@ -283,6 +283,9 @@ def main():
         print(__doc__)
         sys.exit(1)
     ep = json.load(open(sys.argv[1], encoding="utf-8"))
+    if ep.get("stil") == "gece":  # tek sahne, karanlık minimal tarz
+        import sahne
+        return sahne.main()
     out = sys.argv[2]
     onizleme = None
     if "--onizleme" in sys.argv:

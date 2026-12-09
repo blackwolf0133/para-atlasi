@@ -1,0 +1,342 @@
+{
+ "id": "112",
+ "stil": "gece",
+ "title": "Aramıza ördüğümüz duvar",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.3,
+   3.0,
+   "HER ŞEY BİR SÖZLE BAŞLADI."
+  ],
+  [
+   3.0,
+   9.0,
+   "HER KIRICI SÖZ|BİR TUĞLA OLDU."
+  ],
+  [
+   9.2,
+   13.0,
+   "SONRA BİRBİRİMİZİ|GÖREMEZ OLDUK."
+  ],
+  [
+   13.2,
+   16.4,
+   "AMA BU DUVARI|BİRLİKTE ÖRDÜK."
+  ],
+  [
+   16.4,
+   20.6,
+   "BİRLİKTE DE|YIKABİLİRİZ."
+  ]
+ ],
+ "isik": [
+  [
+   330,
+   0,
+   21
+  ],
+  [
+   750,
+   0,
+   21
+  ]
+ ],
+ "oyuncular": {
+  "a": {
+   "renk": "a",
+   "iz": [
+    [
+     0,
+     3,
+     "dur",
+     330,
+     330,
+     "duz",
+     1
+    ],
+    [
+     3,
+     4.5,
+     "bagir",
+     330,
+     330,
+     "kizgin",
+     1
+    ],
+    [
+     4.5,
+     6,
+     "dur",
+     330,
+     330,
+     "kizgin",
+     1
+    ],
+    [
+     6,
+     7.5,
+     "bagir",
+     330,
+     330,
+     "kizgin",
+     1
+    ],
+    [
+     7.5,
+     9,
+     "dur",
+     330,
+     330,
+     "kizgin",
+     1
+    ],
+    [
+     9,
+     13,
+     "cok",
+     330,
+     300,
+     "uzgun",
+     -1
+    ],
+    [
+     13,
+     13.4,
+     "dur",
+     300,
+     300,
+     "uzgun",
+     1
+    ],
+    [
+     13.4,
+     16.8,
+     "it",
+     300,
+     400,
+     "duz",
+     1
+    ],
+    [
+     16.8,
+     18.6,
+     "yuru",
+     400,
+     478,
+     "gulumse",
+     1
+    ],
+    [
+     18.6,
+     30,
+     "saril",
+     478,
+     478,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "b",
+   "iz": [
+    [
+     0,
+     3,
+     "dur",
+     750,
+     750,
+     "duz",
+     -1
+    ],
+    [
+     3,
+     4.5,
+     "dur",
+     750,
+     750,
+     "sasirmis",
+     -1
+    ],
+    [
+     4.5,
+     6,
+     "bagir",
+     750,
+     750,
+     "kizgin",
+     -1
+    ],
+    [
+     6,
+     7.5,
+     "dur",
+     750,
+     750,
+     "kizgin",
+     -1
+    ],
+    [
+     7.5,
+     9,
+     "bagir",
+     750,
+     750,
+     "kizgin",
+     -1
+    ],
+    [
+     9,
+     13,
+     "cok",
+     750,
+     780,
+     "uzgun",
+     1
+    ],
+    [
+     13,
+     13.6,
+     "dur",
+     780,
+     780,
+     "uzgun",
+     -1
+    ],
+    [
+     13.6,
+     16.8,
+     "it",
+     780,
+     680,
+     "duz",
+     -1
+    ],
+    [
+     16.8,
+     18.6,
+     "yuru",
+     680,
+     602,
+     "gulumse",
+     -1
+    ],
+    [
+     18.6,
+     30,
+     "saril",
+     602,
+     602,
+     "sevinc",
+     -1
+    ]
+   ]
+  }
+ },
+ "nesneler": [
+  {
+   "tur": "duvar",
+   "x": 540,
+   "kolon": 2,
+   "tugla": [
+    [
+     3,
+     0
+    ],
+    [
+     9,
+     26
+    ],
+    [
+     13.4,
+     26
+    ],
+    [
+     16.8,
+     0
+    ]
+   ],
+   "gor": [
+    3,
+    30
+   ]
+  },
+  {
+   "tur": "kalp",
+   "x": 540,
+   "y": 820,
+   "gor": [
+    19.2,
+    30
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   3.2,
+   "dum"
+  ],
+  [
+   4.6,
+   "dum"
+  ],
+  [
+   6.2,
+   "dum"
+  ],
+  [
+   7.6,
+   "dum"
+  ],
+  [
+   9.2,
+   "whoosh"
+  ],
+  [
+   13.4,
+   "whoosh"
+  ],
+  [
+   18.7,
+   "ding"
+  ]
+ ],
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Arayı açan ",
+     "n"
+    ],
+    [
+     "bir söz.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Kapatan ",
+     "n"
+    ],
+    [
+     "bir adım.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "muzik": {
+  "bpm": 66,
+  "minor": true
+ },
+ "caption": "Her kırıcı söz bir tuğla oldu. Sonra birbirimizi göremez olduk. Ama o duvarı birlikte ördük, birlikte de yıkabiliriz.",
+ "hashtags": [
+  "#kimhaklı",
+  "#ilişki",
+  "#evlilik",
+  "#sevgi",
+  "#sözler"
+ ]
+}
