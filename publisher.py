@@ -170,9 +170,32 @@ def _yayinlandi_mi(base, user_id, cid, token, deneme=6):
     return None
 
 
+def search_audio(query=None, audio_type="music", token=None, user_id=None):
+    """Instagram Audio API (Mayıs 2026; yalnız Facebook ile giriş anahtarı): üçüncü taraf kullanımına izinli
+    müzik/orijinal sesleri arar. query yoksa trend sesler döner."""
+    token = token or os.environ["IG_ACCESS_TOKEN"]
+    mode = detect_mode(token)
+    if mode != "facebook":
+        raise PublishError("Instagram ses kütüphanesi yalnız Facebook ile giriş (EAA) anahtarıyla kullanılabilir.")
+    user_id = user_id or resolve_user_id(token, mode)
+    p = {"audio_type": audio_type, "user_id": user_id, "access_token": token}
+    if query:
+        p["search_query"] = query
+    r = _request("GET", f"https://graph.facebook.com/{API_VERSION}/ig_audio", p)
+    if os.environ.get("SES_HAM") == "1":
+        print("HAM:", json.dumps(r, ensure_ascii=False)[:1500], flush=True)
+    if isinstance(r, list):
+        return r
+    for k in ("audio", "data", "audio_assets", "audios", "results"):
+        if isinstance(r.get(k), list):
+            return r[k]
+    return []
+
+
 def publish_reel(video_path=None, video_url=None, caption="", mode=None,
-                 user_id=None, token=None, share_to_feed=True, klasik=False):
-    """Reel paylaşır, {"media_id", "permalink"} döndürür."""
+                 user_id=None, token=None, share_to_feed=True, klasik=False, audio=None):
+    """Reel paylaşır, {"media_id", "permalink"} döndürür.
+    audio: {"audio_id": ..., "audio_volume": 0-100, "video_volume": 0-100} -> Instagram kütüphanesinden müzik eklenir."""
     token = token or os.environ["IG_ACCESS_TOKEN"]
     mode = mode or detect_mode(token)
     user_id = user_id or resolve_user_id(token, mode)
@@ -181,6 +204,8 @@ def publish_reel(video_path=None, video_url=None, caption="", mode=None,
 
     params = {"media_type": "REELS", "caption": caption,
               "share_to_feed": "true" if share_to_feed else "false", "access_token": token}
+    if audio:
+        params["audio_configuration"] = json.dumps(audio)
 
     upload_error = None
     if klasik and video_url:

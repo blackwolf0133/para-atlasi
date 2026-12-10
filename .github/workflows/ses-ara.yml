@@ -1,0 +1,28 @@
+# Instagram müzik kütüphanesinde arama yapar (hiçbir şey paylaşmaz).
+name: Ses ara
+on:
+  workflow_dispatch:
+    inputs:
+      sorgular:
+        description: "Aramalar, | ile ayrılmış (boş = trend)"
+        default: ""
+      tip:
+        description: "music ya da original_sound"
+        default: "music"
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Ara
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_MODE: ${{ vars.IG_MODE }}
+          SORGULAR: ${{ inputs.sorgular }}
+          AUDIO_TYPE: ${{ inputs.tip }}
+        run: python tools/ses_ara.py
