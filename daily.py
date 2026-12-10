@@ -165,16 +165,24 @@ def tr_baslik(s):
     return " ".join(out)
 
 
-ONE_CIKAR = ["#keşfet", "#reels", "#keşfetbeniöneçıkar", "#viral", "#kimhaklı"]
+# Instagram Aralık 2025'ten beri gönderi/Reel başına EN FAZLA 5 etiket kabul ediyor.
+# Dağılım: 2 konu etiketi (bölümden) + 2 çöp adam/anime viral etiketi + 1 genel (#keşfet).
+STIL_ETIKET = ["#çöpadam", "#anime"]
+GENEL_ETIKET = ["#keşfet"]
 
 
 def etiketler(ep):
-    """Konu etiketleri (bölümden) + Reels'i öne çıkaran genel etiketler; tekrarsız, en çok 10."""
+    """En çok 5 etiket, tekrarsız: konu(2) + stil(2) + genel(1); eksik kalırsa konu etiketleriyle doldurulur."""
     out = []
-    for h in list(ep.get("hashtags", [])) + ONE_CIKAR:
+
+    def ekle(h):
         if h.lower() not in [x.lower() for x in out]:
             out.append(h)
-    return " ".join(out[:10])
+
+    konu = list(ep.get("hashtags", []))
+    for h in konu[:2] + STIL_ETIKET + GENEL_ETIKET + konu[2:]:
+        ekle(h)
+    return " ".join(out[:5])
 
 
 def caption(ep):
