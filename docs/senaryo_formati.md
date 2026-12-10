@@ -23,3 +23,10 @@ Süre 25-27 sn: 0-2.6 kanca, 2.8-14.5 sayaç + iki şerit, 14.5-18 final değerl
 - Tartışmalı siyaset, din, sağlık tavsiyesi, kişi/marka adı yok. Finansal tavsiye vermiyoruz: genel benzetme.
 - Söz tek cümle, sade, akılda kalır. Sayılar gerçekçi ve görünür biçimde artar/azalır.
 - Her yeni bölümde bir önceki 5 bölümden farklı tema ve farklı poz dizisi seç.
+
+## Müzik (10 Aralık)
+Her bölüme `"duygu"` alanı yaz: `sevgi` | `duygusal` | `motivasyon` | `dusunceli`. Paylaşımda bu duyguya uygun Instagram kütüphane müziği eklenir (kanal/ig_ses.json, dönüşümlü). Alan yoksa başlık/etiketten tahmin edilir.
+
+## Tarzlar
+- Varsayılan: iki şeritli "iki kader" (kader/uret.py).
+- `"stil": "gece"`: tek sahne, siyah zemin, yansıma, daktilo üst yazı (kader/sahne.py; örnek episodes/112). Sırada iki tarz dönüşümlü olsun.
