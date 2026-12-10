@@ -49,6 +49,7 @@ def queue():
         ep = json.load(open(path, encoding="utf-8"))
         if ep["id"] not in done and not ep.get("skip"):
             eps.append((os.path.relpath(path, ROOT), ep))
+    eps.sort(key=lambda x: 0 if x[1].get("oncelik") else 1)  # "oncelik": true olan öne geçer (sıralama kararlı)
     return eps
 
 
