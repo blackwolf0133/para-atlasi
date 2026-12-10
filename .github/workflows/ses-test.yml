@@ -1,0 +1,27 @@
+# Ses eklemeyi paylaşmadan dener (yalnız kapsayıcı oluşturur, media_publish yok).
+name: Ses test
+on:
+  workflow_dispatch:
+    inputs:
+      sesler:
+        description: "audio_id'ler, boşlukla"
+        required: true
+      video_url:
+        description: "herkese açık mp4"
+        default: "https://github.com/blackwolf0133/para-atlasi/releases/download/hazir-105/105.mp4"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_MODE: ${{ vars.IG_MODE }}
+          SESLER: ${{ inputs.sesler }}
+          VIDEO_URL: ${{ inputs.video_url }}
+        run: python tools/ses_test.py
