@@ -1,0 +1,394 @@
+{
+ "id": "113",
+ "stil": "gece",
+ "title": "Zinciri kıran",
+ "duygu": "motivasyon",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.3,
+   3.2,
+   "BAZILARI GEÇMİŞİNİ|SÜRÜKLER."
+  ],
+  [
+   3.4,
+   8.8,
+   "HER ADIMDA|DAHA AĞIR GELİR."
+  ],
+  [
+   9.4,
+   14.3,
+   "AMA ZİNCİRİ KIRAN|ELİNDEKİ KARARDIR."
+  ],
+  [
+   15.2,
+   20.6,
+   "BIRAKTIĞINDA|HAFİFLERSİN."
+  ]
+ ],
+ "isik": [
+  [
+   300,
+   0,
+   12.5
+  ],
+  [
+   940,
+   10,
+   23
+  ]
+ ],
+ "oyuncular": {
+  "a": {
+   "renk": "a",
+   "iz": [
+    [
+     0,
+     2,
+     "dur",
+     300,
+     300,
+     "uzgun",
+     1
+    ],
+    [
+     2,
+     10,
+     "it",
+     300,
+     700,
+     "uzgun",
+     1
+    ],
+    [
+     10,
+     12.2,
+     "cok",
+     700,
+     700,
+     "uzgun",
+     1
+    ],
+    [
+     12.2,
+     14.5,
+     "bagir",
+     700,
+     700,
+     "kizgin",
+     1
+    ],
+    [
+     14.5,
+     15.3,
+     "dur",
+     700,
+     700,
+     "sasirmis",
+     1
+    ],
+    [
+     15.3,
+     18.5,
+     "kos",
+     700,
+     850,
+     "gulumse",
+     1
+    ],
+    [
+     18.6,
+     30,
+     "saril",
+     850,
+     850,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "b",
+   "gor": [
+    10.4,
+    30
+   ],
+   "iz": [
+    [
+     0,
+     30,
+     "dur",
+     940,
+     940,
+     "gulumse",
+     -1
+    ],
+    [
+     18.6,
+     30,
+     "saril",
+     940,
+     940,
+     "sevinc",
+     -1
+    ]
+   ]
+  }
+ },
+ "nesneler": [
+  {
+   "tur": "tas",
+   "x": [
+    [
+     0,
+     60
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     10,
+     460
+    ]
+   ],
+   "r": 78,
+   "gor": [
+    0,
+    30
+   ]
+  },
+  {
+   "tur": "zincir",
+   "bir": "a",
+   "x2": [
+    [
+     0,
+     60
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     10,
+     460
+    ]
+   ],
+   "gor": [
+    0.2,
+    14.5
+   ]
+  }
+ ],
+ "kamera": [
+  [
+   0,
+   14.3,
+   1.0,
+   1.1,
+   540
+  ],
+  [
+   14.3,
+   14.7,
+   1.1,
+   1.17,
+   540
+  ],
+  [
+   14.7,
+   21.5,
+   1.17,
+   1.0,
+   540
+  ]
+ ],
+ "sarsinti": [
+  [
+   12.5,
+   5,
+   0.3
+  ],
+  [
+   13.3,
+   7,
+   0.3
+  ],
+  [
+   14.0,
+   9,
+   0.4
+  ],
+  [
+   14.5,
+   26,
+   0.7
+  ]
+ ],
+ "flas": [
+  [
+   14.5,
+   0.55
+  ]
+ ],
+ "sfx": [
+  [
+   2.4,
+   "step_stone",
+   -7
+  ],
+  [
+   3.25,
+   "step_stone",
+   -9
+  ],
+  [
+   4.1,
+   "step_stone",
+   -7
+  ],
+  [
+   4.95,
+   "step_stone",
+   -9
+  ],
+  [
+   5.8,
+   "step_stone",
+   -7
+  ],
+  [
+   6.65,
+   "step_stone",
+   -9
+  ],
+  [
+   7.5,
+   "step_stone",
+   -7
+  ],
+  [
+   8.35,
+   "step_stone",
+   -9
+  ],
+  [
+   9.2,
+   "step_stone",
+   -7
+  ],
+  [
+   9.6,
+   "heart_beat",
+   -6
+  ],
+  [
+   10.6,
+   "rise_tension",
+   -5
+  ],
+  [
+   14.5,
+   "break_rock",
+   0
+  ],
+  [
+   14.5,
+   "boom_deep",
+   -1
+  ],
+  [
+   14.52,
+   "impact_slam",
+   -4
+  ],
+  [
+   15.3,
+   "whoosh_fast",
+   -4
+  ],
+  [
+   16.4,
+   "cloth_rustle",
+   -8
+  ],
+  [
+   18.7,
+   "success_triad",
+   -5
+  ],
+  [
+   18.75,
+   "cloth_rustle",
+   -6
+  ],
+  [
+   19.5,
+   "like_twinkle",
+   -9
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 66,
+  "bolumler": [
+   [
+    0,
+    14.5,
+    "minor",
+    0.35
+   ],
+   [
+    14.5,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Geçmiş ",
+     "n"
+    ],
+    [
+     "ağırlıktır.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Bırakmak ",
+     "n"
+    ],
+    [
+     "seçimdir.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Bazıları geçmişini sürükler. Zinciri kırmak bir karar meselesi. Bırakınca hafifliyorsun.",
+ "hashtags": [
+  "#kimhaklı",
+  "#motivasyon",
+  "#geçmiş",
+  "#kendinebak",
+  "#sözler"
+ ]
+}

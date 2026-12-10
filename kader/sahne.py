@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cizim import *  # noqa
 import cizim as cz
 import ses as kses
+import ses2
 import uret
 uret.BG1 = (0.0, 0.0, 0.0)  # gece: kapanış da simsiyah
 
@@ -215,7 +216,7 @@ def nesne_ciz(c, ep, t, konum):
             a = ease((t - g[0]) / 0.4)
             kalp(c, n["x"], n["y"] - 20 * a, 34 * (0.6 + 0.4 * a), a)
         elif tur == "zincir":
-            o1, o2 = konum.get(n["bir"]), konum.get(n["iki"])
+            o1, o2 = konum.get(n["bir"]), konum.get(n.get("iki"))
             p1 = o1 if o1 else (n["x1"], ZEMIN - 40)
             p2 = o2 if o2 else (deger_t(n["x2"], t) if isinstance(n.get("x2"), list) else n.get("x2", 540), ZEMIN - 40)
             zincir(c, p1[0], p1[1] - 40, p2[0], p2[1] - 40)
@@ -273,11 +274,24 @@ def uret_konum(o, t):
     return (lerp(p[3], p[4], u if yuru else ease(u)), p[8] if len(p) > 8 else ZEMIN)
 
 
-def kare_ciz(ep, t):
+_VIG = None
+
+
+def vinyet():
+    global _VIG
+    if _VIG is None:
+        import numpy as np
+        y, x = np.mgrid[0:H, 0:W].astype("float32")
+        r = ((x - W / 2) / (W * 0.62)) ** 2 + ((y - H * 0.47) / (H * 0.62)) ** 2
+        _VIG = (1.0 - 0.55 * np.clip(r, 0, 1) ** 1.3).astype("float32")[:, :, None]
+    return _VIG
+
+
+def dunya(ep, t):
+    """sahne + zemin yansıması (yazısız); kamera bunu kaydırıp yakınlaştırır."""
     sf, c = yeni()
     c.set_source_rgb(*SIYAH)
     c.paint()
-    # sahne ayrı yüzeyde çizilir, sonra zeminin altına yansıması basılır
     ss, sc = yeni()
     sahne(sc, ep, t)
     c.set_source_surface(ss, 0, 0)
@@ -302,11 +316,66 @@ def kare_ciz(ep, t):
         c.fill()
     else:
         su(c, t, ep["su_y"])
+    return sf
+
+
+def kamera(ep, t):
+    """(zoom, dx, dy): yavaş yaklaşma + olaylarda sarsıntı. ep["kamera"] = [[t0,t1,zoom0,zoom1,odak_x],...]"""
+    z, ox = 1.0, W / 2
+    for t0, t1, z0, z1, fx in ep.get("kamera", [[0, ep["sure"], 1.0, 1.07, W / 2]]):
+        if t0 <= t <= t1:
+            u = ease((t - t0) / max(1e-6, t1 - t0))
+            z, ox = lerp(z0, z1, u), fx
+        elif t > t1:
+            z, ox = z1, fx
+    dx = dy = 0.0
+    for t0, gen, sure in ep.get("sarsinti", []):
+        if t0 <= t < t0 + sure:
+            u = (t - t0) / sure
+            a = gen * (1 - u) ** 2
+            dx += a * math.sin(t * 95)
+            dy += a * math.cos(t * 83)
+    return z, dx, dy, ox
+
+
+def kare_ciz(ep, t, son_islem=True):
+    import numpy as np
+    sf, c = yeni()
+    c.set_source_rgb(*SIYAH)
+    c.paint()
+    z, dx, dy, ox = kamera(ep, t)
+    d = dunya(ep, t)
+    c.save()
+    # odak noktası: yatayda ilgilenilen x, düşeyde zemine yakın
+    fy = ZEMIN - 380
+    c.translate(W / 2 + dx, H / 2 + dy)
+    c.scale(z, z)
+    c.translate(-(W / 2 + (ox - W / 2) * (1 - 1 / z) * 0.0), -H / 2)
+    c.set_source_surface(d, 0, 0)
+    c.paint()
+    c.restore()
     ust_yazi(c, ep, t)
     metin(c, "@kim.hakli.tr", W / 2, 1830, 26, (0.35, 0.36, 0.40), aralik=4)
     ep.setdefault("son", None)
     if ep["son"]:
         uret.kapanis(c, ep, t)
+    if son_islem:
+        sf.flush()
+        a = np.frombuffer(sf.get_data(), np.uint8).reshape(H, W, 4)
+        f = a[:, :, :3].astype(np.float32)
+        f *= vinyet()
+        # ince film greni (her karede farklı)
+        rg = np.random.default_rng(int(t * 1000) + 11)
+        gr = rg.normal(0, 4.0, (H // 2, W // 2, 1)).astype(np.float32)
+        f += np.repeat(np.repeat(gr, 2, 0), 2, 1)
+        # açılış/kapanış kararması + olay flaşı
+        k = min(1.0, t / 0.5) * min(1.0, (ep["sure"] - t) / 0.5)
+        fl = 0.0
+        for t0, gen in ep.get("flas", []):
+            if t0 <= t < t0 + 0.35:
+                fl = max(fl, gen * (1 - (t - t0) / 0.35) ** 2)
+        f = f * k + 255 * fl
+        a[:, :, :3] = np.clip(f, 0, 255).astype(np.uint8)
     return sf
 
 
@@ -328,7 +397,12 @@ def main():
         kare_ciz(ep, float(sys.argv[sys.argv.index("--onizleme") + 1])).write_to_png(out)
         return
     wav = out.rsplit(".", 1)[0] + ".wav"
-    kses.uret(wav, ep["sure"], olaylar(ep), ep.get("muzik", {"bpm": 70, "minor": True}))
+    if ep.get("ses2"):
+        sec = dict(ep["ses2"])
+        _, lu, tp = ses2.uret(wav, ep["sure"], [tuple(x) for x in ep.get("sfx", [])], sec)
+        print(f"ses: {lu:.1f} LUFS, tepe {tp:.1f} dBTP", flush=True)
+    else:
+        kses.uret(wav, ep["sure"], olaylar(ep), ep.get("muzik", {"bpm": 70, "minor": True}))
     v = Video(out, FPS, ses=wav)
     n = int(ep["sure"] * FPS)
     for i in range(n):
