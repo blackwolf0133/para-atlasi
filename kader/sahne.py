@@ -355,7 +355,7 @@ def kare_ciz(ep, t, son_islem=True):
     c.paint()
     c.restore()
     ust_yazi(c, ep, t)
-    metin(c, "@kim.hakli.tr", W / 2, 1830, 26, (0.35, 0.36, 0.40), aralik=4)
+    metin(c, ep.get("handle", "@kim.hakli.tr"), W / 2, 1830, 26, (0.35, 0.36, 0.40), aralik=4)
     ep.setdefault("son", None)
     if ep["son"]:
         uret.kapanis(c, ep, t)

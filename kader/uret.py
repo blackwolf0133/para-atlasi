@@ -229,9 +229,9 @@ def kapanis(c, ep, t):
     ct = t0 + 0.5 + n * 0.7 + 0.9
     ca = ease((t - ct) / 0.5)
     if ca > 0:
-        metin(c, "BUNU GÖRMESİ GEREKEN", W / 2, 1250, 64, BEYAZ, alpha=ca, golge=3)
-        metin(c, "BİRİNE GÖNDER", W / 2, 1330, 64, ALTIN, alpha=ca, golge=3)
-        metin(c, "@kim.hakli.tr", W / 2, 1700, 44, ALTIN, alpha=ca, aralik=2)
+        metin(c, ep.get("cta", ["BUNU GÖRMESİ GEREKEN", "BİRİNE GÖNDER"])[0], W / 2, 1250, 64, BEYAZ, alpha=ca, golge=3)
+        metin(c, ep.get("cta", ["BUNU GÖRMESİ GEREKEN", "BİRİNE GÖNDER"])[1], W / 2, 1330, 64, ALTIN, alpha=ca, golge=3)
+        metin(c, ep.get("handle", "@kim.hakli.tr"), W / 2, 1700, 44, ALTIN, alpha=ca, aralik=2)
 
 
 def kare_ciz(ep, t):

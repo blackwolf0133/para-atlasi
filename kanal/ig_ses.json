@@ -1,8 +1,8 @@
 {
- "aktif": true,
+ "aktif": false,
  "audio_volume": 100,
  "video_volume": 0,
- "not": "Videonun duygusuna göre (bölümde 'duygu' alanı; yoksa başlık/etiketten tahmin) Instagram müzik kütüphanesinden ses seçilir, her duyguda dönüşümlü. Yeni ses: önce 'Ses ara', sonra 'Ses test' ile dene, OK olanı ekle. 10 Aralık: hepsi test edildi.",
+ "not": "Videonun duygusuna göre (bölümde 'duygu' alanı; yoksa başlık/etiketten tahmin) Instagram müzik kütüphanesinden ses seçilir, her duyguda dönüşümlü. Yeni ses: önce 'Ses ara', sonra 'Ses test' ile dene, OK olanı ekle. 10 Aralık: hepsi test edildi. | 10 Aralık: kullanıcı kararıyla kapatıldı, kendi ürettiğimiz müzik+efekt kullanılıyor.",
  "duygular": {
   "sevgi": [
    {
