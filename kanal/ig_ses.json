@@ -1,0 +1,64 @@
+{
+ "aktif": true,
+ "audio_volume": 100,
+ "video_volume": 0,
+ "not": "Videonun duygusuna göre (bölümde 'duygu' alanı; yoksa başlık/etiketten tahmin) Instagram müzik kütüphanesinden ses seçilir, her duyguda dönüşümlü. Yeni ses: önce 'Ses ara', sonra 'Ses test' ile dene, OK olanı ekle. 10 Aralık: hepsi test edildi.",
+ "duygular": {
+  "sevgi": [
+   {
+    "audio_id": "609941470921567",
+    "title": "Someone Special – Brian Withycombe"
+   },
+   {
+    "audio_id": "2369292250000378",
+    "title": "Listen To My Heart – Brian Withycombe"
+   }
+  ],
+  "duygusal": [
+   {
+    "audio_id": "134367083941949",
+    "title": "Moments Emotional – Scott Dugdale"
+   },
+   {
+    "audio_id": "473815599863496",
+    "title": "Glass Piano – Ella Joy Meir"
+   },
+   {
+    "audio_id": "5513486825393122",
+    "title": "Hidden Beneath – Sam Marshall"
+   },
+   {
+    "audio_id": "2901292166597584",
+    "title": "Luna – Scott Dugdale"
+   }
+  ],
+  "motivasyon": [
+   {
+    "audio_id": "907108521983972",
+    "title": "Push It – LAVLO"
+   },
+   {
+    "audio_id": "1718702835915824",
+    "title": "Fresh Start – Magnetic Sirens"
+   },
+   {
+    "audio_id": "24357110390657450",
+    "title": "Elevate – Giulio Cercato"
+   },
+   {
+    "audio_id": "9513789255356881",
+    "title": "Power On (Instrumental) – Giulio Cercato"
+   }
+  ],
+  "dusunceli": [
+   {
+    "audio_id": "493652384544163",
+    "title": "Pensive Dream – Scott Dugdale"
+   },
+   {
+    "audio_id": "1639613814187398",
+    "title": "2:00 AM – LAVLO"
+   }
+  ]
+ }
+}

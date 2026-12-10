@@ -234,7 +234,47 @@ def guvenli_yukle(path, video_url):
         return None
 
 
-def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4):
+DUYGU_KELIME = {
+    "sevgi": ["ilişki", "evlilik", "sevgi", "aşk", "sarıl", "duvar"],
+    "duygusal": ["anne", "baba", "ebeveyn", "çocuk", "aile", "yalnız", "bağır", "kaynana"],
+    "motivasyon": ["motivasyon", "erteleme", "başla", "yapan", "pes", "deneme", "spor", "hedef", "disiplin"],
+    "dusunceli": ["para", "birik", "harca", "gelir", "esnaf", "ticaret", "taksit", "maaş", "satan"],
+}
+
+
+def duygu_bul(ep):
+    if ep.get("duygu"):
+        return ep["duygu"]
+    metin_ = (ep.get("title", "") + " " + " ".join(ep.get("hashtags", []))).lower()
+    for d, kel in DUYGU_KELIME.items():
+        if any(k in metin_ for k in kel):
+            return d
+    return "dusunceli"
+
+
+def ig_ses_sec(ep):
+    """kanal/ig_ses.json: videonun duygusuna göre Instagram müzik kütüphanesinden ses (dönüşümlü).
+    Bölümde "ig_ses": audio_id ya da "yok" olabilir; "duygu": sevgi|duygusal|motivasyon|dusunceli."""
+    try:
+        k = json.load(open(os.path.join(ROOT, "kanal", "ig_ses.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not k.get("aktif") or ep.get("ig_ses") == "yok":
+        return None
+    d = duygu_bul(ep)
+    liste = k.get("duygular", {}).get(d) or [x for v in k.get("duygular", {}).values() for x in v]
+    if not liste:
+        return None
+    if ep.get("ig_ses"):
+        sec = {"audio_id": ep["ig_ses"], "title": "?"}
+    else:
+        n = len([x for x in load_state().get("posted", []) if x.get("ig_ses_duygu") == d])
+        sec = liste[n % len(liste)]
+    return {"audio_id": str(sec["audio_id"]), "audio_volume": int(k.get("audio_volume", 100)),
+            "video_volume": int(k.get("video_volume", 0)), "_ad": sec.get("title", "?"), "_duygu": d}
+
+
+def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4, audio=None):
     """Meta videoyu arada bir işleyemiyor (ProcessingFailedError / Transcoding Error / 2207082).
     Hata yayınlamadan ÖNCEKİ aşamadaysa yeni bir yükleme kaydıyla tekrar dener:
     1. deneme: asıl video adresten; sonra Instagram'ın en sorunsuz kabul ettiği biçime yeniden kodlanmış video
@@ -254,11 +294,20 @@ def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4):
                 path = guvenli
                 url = g_url if (g_url and n != 2) else None
         try:
+            if audio:
+                # Instagram sesi yalnız klasik (adresten) yolda kesin uygulanıyor (Bir Zamanlar Biz 8 Aralık dersi)
+                u = g_url if (n in (0, 3) and g_url) else video_url
+                cfg = {k: v for k, v in audio.items() if not k.startswith("_")}
+                return publisher.publish_reel(video_path=None, video_url=u, caption=caption, klasik=True, audio=cfg)
             if n in (0, 3) and g_url:
                 # Önce klasik yol: yeniden kodlanmış videoyu Meta adresten indirsin (15 Kasım testinde tek çalışan yol)
                 return publisher.publish_reel(video_path=None, video_url=g_url, caption=caption, klasik=True)
             return publisher.publish_reel(video_path=path, video_url=url, caption=caption)
         except publisher.PublishError as e:
+            if audio and "media_publish" not in str(e) and ("audio" in str(e).lower() or "517" in str(e)):
+                print(f"::warning::Instagram sesi kabul edilmedi, kendi sesimizle devam: {str(e)[:200]}", flush=True)
+                audio = None
+                continue
             if "media_publish" in str(e) or n == deneme - 1:
                 raise
             bekle = 60 * min(n + 1, 2)
@@ -296,7 +345,10 @@ def hikaye_paylas(publisher, video_path, video_url):
 def cmd_publish(a):
     import publisher
     _, ep = find(a.id)
-    res = paylas_tekrarli(publisher, a.video_path, a.video_url, caption(ep))
+    ses = ig_ses_sec(ep)
+    if ses:
+        print(f"Instagram müziği ({ses['_duygu']}): {ses['_ad']} ({ses['audio_id']})", flush=True)
+    res = paylas_tekrarli(publisher, a.video_path, a.video_url, caption(ep), audio=ses)
     st = load_state()
     if ep.get("dal"):
         q = queue()
@@ -308,7 +360,8 @@ def cmd_publish(a):
         save_state(st0)
     st = load_state()
     st["posted"].append({"id": ep["id"], "title": ep["title"], "date": today_tr(), "slot": saat_kapisi.gecerli_slot()[0] or "",
-                         "media_id": res["media_id"], "permalink": res.get("permalink")})
+                         "media_id": res["media_id"], "permalink": res.get("permalink"),
+                         **({"ig_ses": ses["_ad"], "ig_ses_duygu": ses["_duygu"]} if ses else {})})
     save_state(st)
     print(f"Paylaşıldı: {ep['title']} -> {res.get('permalink')}")
     hid = hikaye_paylas(publisher, a.video_path, a.video_url)
