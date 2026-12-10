@@ -80,6 +80,14 @@ jobs:
           ID="${{ steps.sec.outputs.id }}"
           python daily.py publish "$ID" --video-path "out/${ID}.mp4" \
             --video-url "https://github.com/${{ github.repository }}/releases/download/hazir-${ID}/${ID}.mp4"
+      - name: YouTube Shorts'a yükle
+        if: steps.sec.outputs.id != ''
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python youtube.py "${{ steps.sec.outputs.id }}" "out/${{ steps.sec.outputs.id }}.mp4"
       - name: Kaydı yaz
         if: steps.sec.outputs.id != ''
         run: |
