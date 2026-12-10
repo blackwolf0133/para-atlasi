@@ -1,0 +1,29 @@
+name: YouTube test
+on:
+  workflow_dispatch:
+    inputs:
+      bolum:
+        description: "Test için yüklenecek hazır bölüm (özel olarak yüklenir)"
+        default: "104"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Videoyu indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "hazir-${{ inputs.bolum }}" -D out --repo "${{ github.repository }}"
+      - name: YouTube'a ÖZEL yükle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_GIZLILIK: private
+        run: python youtube.py "${{ inputs.bolum }}" "out/${{ inputs.bolum }}.mp4"
