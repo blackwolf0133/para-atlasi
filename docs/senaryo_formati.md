@@ -30,3 +30,13 @@ Her bölüme `"duygu"` alanı yaz: `sevgi` | `duygusal` | `motivasyon` | `dusunc
 ## Tarzlar
 - Varsayılan: iki şeritli "iki kader" (kader/uret.py).
 - `"stil": "gece"`: tek sahne, siyah zemin, yansıma, daktilo üst yazı (kader/sahne.py; örnek episodes/112). Sırada iki tarz dönüşümlü olsun.
+
+## "gece" tarzı: katmanlı arka plan + çizgi açılışı (11 Aralık, ZORUNLU)
+
+Kullanıcı kararı: bundan sonraki TÜM "gece" bölümleri katmanlı kompozisyon ve çizgi açılışıyla yapılır (örnek: episodes/114_karanlikta_yuru.json).
+
+- `"katman": [...]` uzaktan yakına (`derinlik` 0..1) sırasıyla: `yildiz`, `ay` (x,y,r), `dag` (y, amp), `sehir` (y, hmin, hmax), `agac` (x listesi, y, uz). Her katmanın `ciz: [t0,t1]` açılış süresi (çizgi çizilir gibi belirir), `kayma` px/sn (yavaş yatay kayma = derinlik), `tohum` vardır.
+- `"kor": 16` ön planda bulanık ateşböcekleri.
+- Oyuncuda `"belir": [t0,t1]` ile figür aşağıdan yukarı ışık çizgisiyle belirir.
+- Konuya göre katman seç: yürüme/umut -> ay+şehir+dağ; yalnızlık -> yıldız+dağ+ağaç; hepsi ZEMIN çizgisinin (y=1230) üstünde kalsın, üst yazı (y 290-420) boş kalsın.
+- Ses: ses2 müziği artık yumuşak uzun akorlarla çalar (sekizlik piyano arpeji "dit dit" gibi itici bulunduğu için kaldırıldı). Adım sesleri -16 dB civarı, `like_twinkle` gibi tiz tıngırtıları arka plana koyma.

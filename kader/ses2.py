@@ -84,26 +84,22 @@ def muzik(sure, mod="minor", bpm=68, enerji=0.6, tohum=3):
         # alt bas
         sb = np.sin(2 * np.pi * hz(kok - 12) * np.arange(ns(bar)) / SR) * np.exp(-np.arange(ns(bar)) / SR * 0.9)
         dsp.place(out, dsp.st(sb), t0, 0.28 + 0.3 * enerji)
-        # piyano: düşük enerjide her ölçüde tek uzun nota, yüksek enerjide sekizlik arpej
+        # piyano: yumuşak, uzun tınlayan akor (sekizlik arpej "dit dit" gibi itici durduğu için kaldırıldı).
+        # Düşük enerji: iki nota. Yüksek enerji: ölçü başında ağır, ikinci yarıda hafif "yayılan" akor.
         if enerji < 0.45:
             for j, m in enumerate((notalar[0] + 12, notalar[2] + 12)):
                 x = piyano(hz(m + (12 if j else 0)), 2.6, 0.5, tohum + b * 3 + j)
                 dsp.place(out, dsp.pan(x, -0.2 + 0.4 * j), t0 + j * (bar / 2), 0.9)
         else:
-            adim = 60.0 / bpm / 2
-            desen = [0, 1, 2, 1, 2, 1, 2, 1] if enerji < 0.8 else [0, 1, 2, 3, 2, 1, 2, 3]
-            ext = notalar + [notalar[0] + 12]
-            for k, d in enumerate(desen):
-                m = ext[d] + 12 + (12 if k % 4 == 3 else 0)
-                x = piyano(hz(m), 1.1, 0.42 + 0.3 * enerji * (1 if k % 2 == 0 else 0.7), tohum + b * 11 + k)
-                dsp.place(out, dsp.pan(x, -0.3 + 0.6 * (k % 3) / 2), t0 + k * adim, 0.9)
-        # yüksek enerjide yumuşak vuruş (kick + hafif şaplak)
+            for blok, (bt, vel) in enumerate(((0.0, 0.50), (bar / 2, 0.34))):
+                for k, m in enumerate((notalar[0] + 12, notalar[1] + 12, notalar[2] + 12)):
+                    x = piyano(hz(m), bar * 0.55 + 1.0, vel * (0.8 + 0.1 * k), tohum + b * 11 + blok * 5 + k)
+                    dsp.place(out, dsp.pan(x, -0.25 + 0.25 * k), t0 + bt + k * 0.11, 0.9)
+        # yüksek enerjide yalnızca ölçü başında çok yumuşak alt vuruş (kick değil, nabız gibi)
         if enerji >= 0.7:
-            for q in range(4):
-                tk = t0 + q * 60.0 / bpm
-                tt = np.arange(ns(0.35)) / SR
-                kick = np.sin(2 * np.pi * (48 + 90 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 9)
-                dsp.place(out, dsp.st(kick), tk, 0.55 * enerji)
+            tt = np.arange(ns(0.6)) / SR
+            nab = np.sin(2 * np.pi * (44 + 30 * np.exp(-tt * 14)) * tt) * np.exp(-tt * 5)
+            dsp.place(out, dsp.st(nab), t0, 0.22 * enerji)
     # hacimli yankı
     ir = dsp.make_ir(2.6, tohum, hf=1.4)
     wet = dsp.convolve_st(out, ir)
