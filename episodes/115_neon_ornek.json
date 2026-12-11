@@ -93,24 +93,14 @@
  ],
  "sfx": [
   [
-   0.1,
-   "rise_air",
-   -9
-  ],
-  [
-   2.3,
-   "whoosh_soft",
-   -8
-  ],
-  [
    15.5,
    "whoosh_soft",
-   -6
+   -9
   ],
   [
    16.1,
    "notify_lift",
-   -9
+   -12
   ]
  ],
  "son": {
@@ -143,9 +133,8 @@
   "#kimhaklı",
   "#motivasyon"
  ],
- "ses3": {
-  "bpm": 100,
-  "vurus_t0": 2.4,
-  "vurus_t1": 15.5
+ "ses4": {
+  "son_t": 15.5,
+  "sfx_db": -12
  }
 }

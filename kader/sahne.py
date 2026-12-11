@@ -20,6 +20,7 @@ import cizim as cz
 import ses as kses
 import ses2
 import ses3
+import ses4
 import uret
 uret.BG1 = (0.0, 0.0, 0.0)  # gece: kapanış da simsiyah
 
@@ -736,7 +737,10 @@ def main():
         kare_ciz(ep, float(sys.argv[sys.argv.index("--onizleme") + 1])).write_to_png(out)
         return
     wav = out.rsplit(".", 1)[0] + ".wav"
-    if ep.get("ses3"):
+    if ep.get("ses4"):
+        _, lu, tp = ses4.uret(wav, ep["sure"], [tuple(x) for x in ep.get("sfx", [])], dict(ep["ses4"]))
+        print(f"ses: {lu:.1f} LUFS, tepe {tp:.1f} dBTP", flush=True)
+    elif ep.get("ses3"):
         _, lu, tp = ses3.uret(wav, ep["sure"], [tuple(x) for x in ep.get("sfx", [])], dict(ep["ses3"]))
         print(f"ses: {lu:.1f} LUFS, tepe {tp:.1f} dBTP", flush=True)
     elif ep.get("ses2"):

@@ -93,70 +93,16 @@
  ],
  "sfx": [
   [
-   2.4,
-   "tick_glass",
-   -20
-  ],
-  [
-   4.33,
-   "tick_glass",
-   -20
-  ],
-  [
-   6.27,
-   "tick_glass",
-   -20
-  ],
-  [
-   8.21,
-   "tick_glass",
-   -20
-  ],
-  [
-   10.14,
-   "tick_glass",
-   -20
-  ],
-  [
-   12.08,
-   "tick_glass",
-   -20
-  ],
-  [
-   14.01,
-   "tick_glass",
-   -20
-  ],
-  [
    15.5,
    "whoosh_soft",
-   -6
+   -9
   ],
   [
    16.1,
    "notify_lift",
-   -9
+   -12
   ]
  ],
- "ses2": {
-  "bpm": 62,
-  "bolumler": [
-   [
-    0,
-    7,
-    "minor",
-    0.3
-   ],
-   [
-    7,
-    20,
-    "major",
-    0.8
-   ]
-  ],
-  "muzik_db": -6.5,
-  "sfx_db": -1.5
- },
  "son": {
   "t": 15.5,
   "satirlar": [
@@ -186,5 +132,9 @@
  "hashtags": [
   "#kimhaklı",
   "#motivasyon"
- ]
+ ],
+ "ses4": {
+  "son_t": 15.5,
+  "sfx_db": -12
+ }
 }
