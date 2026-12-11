@@ -522,11 +522,98 @@ def vinyet():
     return _VIG
 
 
+def tema_arka(c, ep, t):
+    """ep["tema"]: "neon" (synthwave) | "mavi" (mavi baskı). Katmanların yerine geçer."""
+    tm = ep.get("tema")
+    if tm == "neon":
+        g = cairo.LinearGradient(0, 0, 0, ZEMIN)
+        g.add_color_stop_rgb(0, 0.03, 0.0, 0.10)
+        g.add_color_stop_rgb(0.55, 0.30, 0.02, 0.38)
+        g.add_color_stop_rgb(1, 0.85, 0.12, 0.45)
+        c.set_source(g)
+        c.rectangle(0, 0, W, ZEMIN)
+        c.fill()
+        # yıldızlar
+        import random
+        rg = random.Random(5)
+        for i in range(70):
+            x, y = rg.uniform(0, W), rg.uniform(120, 760)
+            a = 0.35 + 0.45 * abs(math.sin(t * 1.3 + i))
+            c.set_source_rgba(1, 1, 1, a * min(1, t / 1.0))
+            c.arc(x, y, rg.uniform(1.2, 2.6), 0, 6.3)
+            c.fill()
+        # güneş (yatay dilimli)
+        sy = ZEMIN - 330 + 14 * math.sin(t * 0.6)
+        ap = ease(t / 1.6)
+        c.save()
+        c.arc(W / 2, sy, 300 * ap, 0, 6.3)
+        c.clip()
+        g = cairo.LinearGradient(0, sy - 300, 0, sy + 300)
+        g.add_color_stop_rgb(0, 1.0, 0.85, 0.15)
+        g.add_color_stop_rgb(0.5, 1.0, 0.30, 0.45)
+        g.add_color_stop_rgb(1, 0.75, 0.05, 0.75)
+        c.set_source(g)
+        c.paint()
+        c.set_operator(cairo.OPERATOR_CLEAR)
+        for k in range(9):
+            yy = sy + 20 + k * 30 + (t * 14) % 30
+            c.rectangle(0, yy, W, 3 + k * 2.2)
+            c.fill()
+        c.restore()
+        # zemin: koyu + perspektif ızgara
+        c.set_source_rgb(0.04, 0.0, 0.10)
+        c.rectangle(0, ZEMIN, W, H - ZEMIN)
+        c.fill()
+        c.set_line_width(3)
+        hy = ZEMIN
+        for i in range(-14, 15):
+            c.set_source_rgba(0.1, 0.9, 1.0, 0.75)
+            c.move_to(W / 2 + i * 38, hy)
+            c.line_to(W / 2 + i * 260, H)
+            c.stroke()
+        for k in range(10):
+            u = ((k + (t * 0.55) % 1.0) / 10.0)
+            y = hy + (H - hy) * u * u
+            c.set_source_rgba(0.1, 0.9, 1.0, 0.25 + 0.6 * u)
+            c.move_to(0, y)
+            c.line_to(W, y)
+            c.stroke()
+    elif tm == "mavi":
+        c.set_source_rgb(0.035, 0.16, 0.40)
+        c.paint()
+        a = ease(t / 1.2)
+        for step, lw, al in ((45, 1.0, 0.13), (225, 2.0, 0.26)):
+            c.set_source_rgba(0.75, 0.88, 1.0, al * a)
+            c.set_line_width(lw)
+            for x in range(0, W + 1, step):
+                c.move_to(x, 0); c.line_to(x, H); c.stroke()
+            for y in range(0, H + 1, step):
+                c.move_to(0, y); c.line_to(W, y); c.stroke()
+        # çerçeve + künye
+        c.set_source_rgba(0.85, 0.93, 1.0, 0.8 * a)
+        c.set_line_width(3)
+        c.rectangle(40, 60, W - 80, H - 120)
+        c.stroke()
+        metin(c, "PROJE: KİM HAKLI?   ÖLÇEK 1:1", W - 330, H - 84, 22, (0.85, 0.93, 1.0), aralik=3, alpha=0.8 * a)
+        # zemin çizgisi + ölçü okları
+        c.set_source_rgba(1, 1, 1, 0.9 * a)
+        c.set_line_width(3)
+        c.move_to(80, ZEMIN); c.line_to(W - 80, ZEMIN); c.stroke()
+        for xx in (200, 880):
+            c.set_line_width(2)
+            c.set_source_rgba(0.85, 0.93, 1.0, 0.7 * a)
+            c.move_to(xx, ZEMIN + 40); c.line_to(xx, ZEMIN + 110); c.stroke()
+        c.set_source_rgba(0.85, 0.93, 1.0, 0.7 * a)
+        c.move_to(200, ZEMIN + 90); c.line_to(880, ZEMIN + 90); c.stroke()
+        metin(c, "%d MM" % int(680 + 8 * math.sin(t)), 540, ZEMIN + 80, 24, (0.85, 0.93, 1.0), aralik=3, alpha=0.8 * a)
+
+
 def dunya(ep, t):
     """sahne + zemin yansıması (yazısız); kamera bunu kaydırıp yakınlaştırır."""
     sf, c = yeni()
     c.set_source_rgb(*SIYAH)
     c.paint()
+    tema_arka(c, ep, t)
     if ep.get("katman"):
         katman_ciz(c, ep, t)
     ss, sc = yeni()
@@ -534,7 +621,9 @@ def dunya(ep, t):
     c.set_source_surface(ss, 0, 0)
     c.paint()
     kor_ciz(c, ep, t)
-    if not ep.get("su_y"):
+    if ep.get("tema") == "mavi":
+        pass
+    elif not ep.get("su_y"):
         c.save()
         c.rectangle(0, ZEMIN, W, H - ZEMIN)
         c.clip()
@@ -601,10 +690,21 @@ def kare_ciz(ep, t, son_islem=True):
         sf.flush()
         a = np.frombuffer(sf.get_data(), np.uint8).reshape(H, W, 4)
         f = a[:, :, :3].astype(np.float32)
-        f *= vinyet()
+        tm = ep.get("tema")
+        if tm == "mavi":
+            f *= 0.55 + 0.45 * vinyet()
+        else:
+            f *= vinyet()
+        if tm == "neon":
+            import cv2
+            sm = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+            bl = cv2.GaussianBlur(np.clip(sm - 90, 0, 255), (0, 0), 7)
+            bl2 = cv2.GaussianBlur(np.clip(sm - 60, 0, 255), (0, 0), 22)
+            glow = cv2.resize(bl * 0.9 + bl2 * 0.8, (W, H), interpolation=cv2.INTER_LINEAR)
+            f = f + glow
         # ince film greni (her karede farklı)
         rg = np.random.default_rng(int(t * 1000) + 11)
-        gr = rg.normal(0, 4.0, (H // 2, W // 2, 1)).astype(np.float32)
+        gr = rg.normal(0, 2.0 if tm == "mavi" else 4.0, (H // 2, W // 2, 1)).astype(np.float32)
         f += np.repeat(np.repeat(gr, 2, 0), 2, 1)
         # açılış/kapanış kararması + olay flaşı
         k = min(1.0, t / 0.5) * min(1.0, (ep["sure"] - t) / 0.5)
