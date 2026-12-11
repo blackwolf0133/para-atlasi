@@ -93,94 +93,14 @@
  ],
  "sfx": [
   [
-   2.6,
-   "step_stone",
-   -17
+   0.1,
+   "rise_air",
+   -9
   ],
   [
-   3.15,
-   "step_stone",
-   -17
-  ],
-  [
-   3.7,
-   "step_stone",
-   -17
-  ],
-  [
-   4.25,
-   "step_stone",
-   -17
-  ],
-  [
-   4.8,
-   "step_stone",
-   -17
-  ],
-  [
-   5.35,
-   "step_stone",
-   -17
-  ],
-  [
-   5.9,
-   "step_stone",
-   -17
-  ],
-  [
-   6.45,
-   "step_stone",
-   -17
-  ],
-  [
-   7.0,
-   "step_stone",
-   -17
-  ],
-  [
-   7.55,
-   "step_stone",
-   -17
-  ],
-  [
-   8.1,
-   "step_stone",
-   -17
-  ],
-  [
-   8.65,
-   "step_stone",
-   -17
-  ],
-  [
-   9.2,
-   "step_stone",
-   -17
-  ],
-  [
-   9.75,
-   "step_stone",
-   -17
-  ],
-  [
-   10.3,
-   "step_stone",
-   -17
-  ],
-  [
-   10.85,
-   "step_stone",
-   -17
-  ],
-  [
-   11.4,
-   "step_stone",
-   -17
-  ],
-  [
-   11.95,
-   "step_stone",
-   -17
+   2.3,
+   "whoosh_soft",
+   -8
   ],
   [
    15.5,
@@ -193,25 +113,6 @@
    -9
   ]
  ],
- "ses2": {
-  "bpm": 96,
-  "bolumler": [
-   [
-    0,
-    7,
-    "minor",
-    0.3
-   ],
-   [
-    7,
-    20,
-    "major",
-    0.8
-   ]
-  ],
-  "muzik_db": -6.5,
-  "sfx_db": -1.5
- },
  "son": {
   "t": 15.5,
   "satirlar": [
@@ -241,5 +142,10 @@
  "hashtags": [
   "#kimhaklı",
   "#motivasyon"
- ]
+ ],
+ "ses3": {
+  "bpm": 100,
+  "vurus_t0": 2.4,
+  "vurus_t1": 15.5
+ }
 }

@@ -19,6 +19,7 @@ from cizim import *  # noqa
 import cizim as cz
 import ses as kses
 import ses2
+import ses3
 import uret
 uret.BG1 = (0.0, 0.0, 0.0)  # gece: kapanış da simsiyah
 
@@ -735,7 +736,10 @@ def main():
         kare_ciz(ep, float(sys.argv[sys.argv.index("--onizleme") + 1])).write_to_png(out)
         return
     wav = out.rsplit(".", 1)[0] + ".wav"
-    if ep.get("ses2"):
+    if ep.get("ses3"):
+        _, lu, tp = ses3.uret(wav, ep["sure"], [tuple(x) for x in ep.get("sfx", [])], dict(ep["ses3"]))
+        print(f"ses: {lu:.1f} LUFS, tepe {tp:.1f} dBTP", flush=True)
+    elif ep.get("ses2"):
         sec = dict(ep["ses2"])
         _, lu, tp = ses2.uret(wav, ep["sure"], [tuple(x) for x in ep.get("sfx", [])], sec)
         print(f"ses: {lu:.1f} LUFS, tepe {tp:.1f} dBTP", flush=True)

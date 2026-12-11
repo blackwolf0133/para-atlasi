@@ -93,94 +93,39 @@
  ],
  "sfx": [
   [
-   2.6,
-   "step_stone",
-   -17
+   2.4,
+   "tick_glass",
+   -20
   ],
   [
-   3.15,
-   "step_stone",
-   -17
+   4.33,
+   "tick_glass",
+   -20
   ],
   [
-   3.7,
-   "step_stone",
-   -17
+   6.27,
+   "tick_glass",
+   -20
   ],
   [
-   4.25,
-   "step_stone",
-   -17
+   8.21,
+   "tick_glass",
+   -20
   ],
   [
-   4.8,
-   "step_stone",
-   -17
+   10.14,
+   "tick_glass",
+   -20
   ],
   [
-   5.35,
-   "step_stone",
-   -17
+   12.08,
+   "tick_glass",
+   -20
   ],
   [
-   5.9,
-   "step_stone",
-   -17
-  ],
-  [
-   6.45,
-   "step_stone",
-   -17
-  ],
-  [
-   7.0,
-   "step_stone",
-   -17
-  ],
-  [
-   7.55,
-   "step_stone",
-   -17
-  ],
-  [
-   8.1,
-   "step_stone",
-   -17
-  ],
-  [
-   8.65,
-   "step_stone",
-   -17
-  ],
-  [
-   9.2,
-   "step_stone",
-   -17
-  ],
-  [
-   9.75,
-   "step_stone",
-   -17
-  ],
-  [
-   10.3,
-   "step_stone",
-   -17
-  ],
-  [
-   10.85,
-   "step_stone",
-   -17
-  ],
-  [
-   11.4,
-   "step_stone",
-   -17
-  ],
-  [
-   11.95,
-   "step_stone",
-   -17
+   14.01,
+   "tick_glass",
+   -20
   ],
   [
    15.5,
