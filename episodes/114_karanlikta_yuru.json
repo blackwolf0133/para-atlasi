@@ -1,0 +1,285 @@
+{
+  "id": "114",
+  "stil": "gece",
+  "title": "Karanlıkta yürümeye devam et",
+  "duygu": "motivasyon",
+  "sure": 27.0,
+  "ust": [
+    [
+      0.4,
+      3.6,
+      "KARANLIK|UZUN SÜRER."
+    ],
+    [
+      3.9,
+      9.4,
+      "AMA HER ADIM|BİR IŞIK EKLER."
+    ],
+    [
+      10.0,
+      15.4,
+      "KİMSE GÖRMESE BİLE|YÜRÜMEYE DEVAM ET."
+    ],
+    [
+      16.0,
+      20.8,
+      "IŞIĞA VARANLAR|DURMAYANLARDIR."
+    ]
+  ],
+  "katman": [
+    {
+      "tur": "yildiz",
+      "derinlik": 0.0,
+      "ciz": [
+        0.2,
+        2.5
+      ],
+      "n": 80,
+      "y0": 470,
+      "y1": 900,
+      "tohum": 3
+    },
+    {
+      "tur": "ay",
+      "derinlik": 0.0,
+      "x": 800,
+      "y": 640,
+      "r": 105,
+      "ciz": [
+        0.3,
+        3.0
+      ]
+    },
+    {
+      "tur": "dag",
+      "derinlik": 0.15,
+      "y": 1010,
+      "amp": 170,
+      "ciz": [
+        0.6,
+        3.4
+      ],
+      "kayma": 4,
+      "tohum": 5
+    },
+    {
+      "tur": "sehir",
+      "derinlik": 0.4,
+      "y": 1150,
+      "hmin": 90,
+      "hmax": 330,
+      "ciz": [
+        1.2,
+        5.2
+      ],
+      "kayma": 9,
+      "tohum": 8
+    },
+    {
+      "tur": "dag",
+      "derinlik": 0.6,
+      "y": 1200,
+      "amp": 120,
+      "ciz": [
+        1.8,
+        4.2
+      ],
+      "kayma": 18,
+      "tohum": 11
+    },
+    {
+      "tur": "agac",
+      "derinlik": 0.95,
+      "y": 1230,
+      "x": [
+        70,
+        1010
+      ],
+      "uz": 210,
+      "ciz": [
+        2.4,
+        5.2
+      ],
+      "kayma": -3,
+      "tohum": 2
+    }
+  ],
+  "kor": 16,
+  "oyuncular": {
+    "a": {
+      "renk": "b",
+      "belir": [
+        0.4,
+        2.2
+      ],
+      "iz": [
+        [
+          0,
+          2.8,
+          "dur",
+          150,
+          150,
+          "uzgun",
+          1
+        ],
+        [
+          2.8,
+          20.2,
+          "yuru",
+          150,
+          830,
+          "duz",
+          1
+        ],
+        [
+          20.2,
+          21.4,
+          "dur",
+          830,
+          830,
+          "gulumse",
+          1
+        ]
+      ]
+    }
+  },
+  "kamera": [
+    [
+      0,
+      6,
+      1.0,
+      1.06,
+      540
+    ],
+    [
+      6,
+      17,
+      1.06,
+      1.12,
+      540
+    ],
+    [
+      17,
+      21,
+      1.12,
+      1.0,
+      540
+    ]
+  ],
+  "flas": [
+    [
+      9.9,
+      0.25
+    ]
+  ],
+  "sfx": [
+    [
+      3.1,
+      "step_stone",
+      -12
+    ],
+    [
+      3.95,
+      "step_stone",
+      -12
+    ],
+    [
+      4.8,
+      "step_stone",
+      -12
+    ],
+    [
+      5.65,
+      "step_stone",
+      -12
+    ],
+    [
+      6.5,
+      "step_stone",
+      -12
+    ],
+    [
+      7.35,
+      "step_stone",
+      -12
+    ],
+    [
+      8.2,
+      "step_stone",
+      -12
+    ],
+    [
+      9.05,
+      "step_stone",
+      -12
+    ],
+    [
+      9.9,
+      "like_twinkle",
+      -8
+    ],
+    [
+      21.0,
+      "whoosh_soft",
+      -6
+    ],
+    [
+      21.6,
+      "notify_lift",
+      -9
+    ]
+  ],
+  "ses2": {
+    "bpm": 62,
+    "bolumler": [
+      [
+        0,
+        10,
+        "minor",
+        0.3
+      ],
+      [
+        10,
+        27,
+        "major",
+        0.8
+      ]
+    ],
+    "muzik_db": -6.5,
+    "sfx_db": -1.5
+  },
+  "son": {
+    "t": 21.0,
+    "satirlar": [
+      [
+        [
+          "Karanlık ",
+          "n"
+        ],
+        [
+          "geçicidir.",
+          "b"
+        ]
+      ],
+      [
+        [
+          "Yürümek ",
+          "n"
+        ],
+        [
+          "senin elinde.",
+          "a"
+        ]
+      ]
+    ]
+  },
+  "caption": "Karanlık uzun sürer ama her adım bir ışık ekler. Kimse görmese bile yürümeye devam edenler, ışığa varır.",
+  "hashtags": [
+    "#kimhaklı",
+    "#motivasyon",
+    "#hayatdersleri",
+    "#umut",
+    "#sözler"
+  ],
+  "skip": true
+}

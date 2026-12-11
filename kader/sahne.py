@@ -256,6 +256,214 @@ def isik_ciz(c, ep, t):
         c.fill()
 
 
+# ------------------------------------------------------------------ katmanlı kompozisyon (arka plan)
+# ep["katman"] = [{tur: yildiz|ay|dag|sehir|agac, derinlik: 0(uzak)..1(yakın), y: taban, ciz: [t0,t1], kayma: px/sn, tohum}]
+# Uzaktan yakına çizilir; uzak katmanlar daha açık/sisli, yakın katmanlar simsiyah siluet. Çizgi açılışı: kenar
+# çizgisi uzunluğu boyunca "çizilir" (dash kaydırma), siluet dolgusu ardından belirir.
+import random as _rnd
+
+_KG = {}
+
+
+def _dolgu(d):
+    return (0.075 - 0.062 * d, 0.095 - 0.078 * d, 0.16 - 0.13 * d)
+
+
+def _kenar(d):
+    return (0.40 + 0.30 * d, 0.46 + 0.29 * d, 0.64 + 0.26 * d)
+
+
+def _kayma_x(k, t):
+    return -k.get("kayma", 0) * t
+
+
+def _katman_geo(k, ep):
+    key = id(k)
+    if key in _KG:
+        return _KG[key]
+    r = _rnd.Random(k.get("tohum", 1))
+    pad = abs(k.get("kayma", 0)) * ep["sure"] + 160
+    x0, x1 = -pad, W + pad
+    g = {"x0": x0, "x1": x1}
+    tur = k["tur"]
+    if tur == "dag":
+        amp = k.get("amp", 150)
+        f = [r.uniform(110, 170), r.uniform(50, 80), r.uniform(22, 36)]
+        ph = [r.uniform(0, 6.28) for _ in range(3)]
+        pts = []
+        x = x0
+        while x <= x1:
+            v = 0.5 * math.sin(x / f[0] + ph[0]) + 0.3 * math.sin(x / f[1] + ph[1]) + 0.2 * math.sin(x / f[2] + ph[2])
+            pts.append((x, k["y"] - amp * (0.55 + 0.45 * v)))
+            x += 14
+        g["pts"] = pts
+    elif tur == "sehir":
+        b = []
+        x = x0
+        while x < x1:
+            w = r.uniform(54, 118)
+            h = r.uniform(k.get("hmin", 110), k.get("hmax", 380))
+            pen = [(wx, wy) for wx in range(int(x + 12), int(x + w - 10), 22) for wy in range(int(k["y"] - h + 22), int(k["y"] - 14), 30)
+                   if r.random() < 0.22]
+            b.append({"x": x, "w": w, "h": h, "pen": [(a, c_, r.random(), r.uniform(0.5, 1.0)) for a, c_ in pen]})
+            x += w + r.uniform(0, 10)
+        g["b"] = b
+    elif tur == "yildiz":
+        g["y"] = [(r.uniform(0, W), r.uniform(k.get("y0", 120), k.get("y1", 900)), r.uniform(1.2, 3.2), r.uniform(0, 6.28)) for _ in range(k.get("n", 70))]
+    _KG[key] = g
+    return g
+
+
+def _agac(c, x, y, ang, uz, kal, g, r):
+    """çıplak ağaç: g (0..1) büyüme; dallar seviye seviye uzar."""
+    if kal <= 0 or uz < 6:
+        return
+    lv = 6 - kal
+    gr = max(0.0, min(1.0, g * 7 - lv))
+    if gr <= 0:
+        return
+    x2 = x + math.sin(ang) * uz * gr
+    y2 = y - math.cos(ang) * uz * gr
+    c.set_line_width(max(2.0, kal * 3.2))
+    c.move_to(x, y)
+    c.line_to(x2, y2)
+    c.stroke()
+    if gr < 1:
+        return
+    n = 2 if kal > 2 else r.choice((2, 3))
+    for i in range(n):
+        da = r.uniform(0.35, 0.8) * (1 if i % 2 else -1) + r.uniform(-0.12, 0.12)
+        _agac(c, x2, y2, ang + da, uz * r.uniform(0.66, 0.78), kal - 1, g, r)
+
+
+def katman_ciz(c, ep, t):
+    for k in sorted(ep.get("katman", []), key=lambda z: z["derinlik"]):
+        d = k["derinlik"]
+        t0, t1 = k.get("ciz", [0, 1.5])
+        u = max(0.0, min(1.0, (t - t0) / max(1e-6, t1 - t0)))
+        if u <= 0:
+            continue
+        ue = ease(u)
+        ox = _kayma_x(k, t)
+        tur = k["tur"]
+        c.save()
+        c.translate(ox, 0)
+        if tur == "dag":
+            g = _katman_geo(k, ep)
+            pts = g["pts"]
+            L = sum(math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]) for i in range(len(pts) - 1))
+            # siluet dolgusu (kenar çizildikten sonra belirir)
+            fa = max(0.0, (ue - 0.45) / 0.55)
+            if fa > 0:
+                c.move_to(pts[0][0], ZEMIN)
+                for px, py in pts:
+                    c.line_to(px, py)
+                c.line_to(pts[-1][0], ZEMIN)
+                c.close_path()
+                c.set_source_rgba(*_dolgu(d), fa)
+                c.fill()
+                # taban sisi
+                hz = cairo.LinearGradient(0, k["y"] - k.get("amp", 150), 0, k["y"] + 40)
+                hz.add_color_stop_rgba(0, 0.45, 0.55, 0.8, 0)
+                hz.add_color_stop_rgba(1, 0.45, 0.55, 0.8, 0.10 * (1 - d) * fa)
+                c.set_source(hz)
+                c.rectangle(g["x0"], k["y"] - k.get("amp", 150), g["x1"] - g["x0"], k.get("amp", 150) + 40)
+                c.fill()
+            c.set_dash([L, L], L * (1 - ue))
+            c.set_line_width(3.0 + 2.0 * d)
+            c.move_to(*pts[0])
+            for px, py in pts[1:]:
+                c.line_to(px, py)
+            c.set_source_rgba(*_kenar(d), 0.85)
+            c.stroke()
+            c.set_dash([])
+        elif tur == "sehir":
+            g = _katman_geo(k, ep)
+            n = len(g["b"])
+            for i, b in enumerate(g["b"]):
+                # soldan sağa sırayla yükselir
+                bu = max(0.0, min(1.0, ue * (n + 6) / n * 1.0 - (i / n) * 1.0 * 1.0 + 0.0))
+                bu = max(0.0, min(1.0, (ue * 1.25 - (i / n) * 0.9) / 0.35))
+                if bu <= 0:
+                    continue
+                h = b["h"] * ease(bu)
+                x, w, y = b["x"], b["w"], k["y"]
+                c.rectangle(x, y - h, w, h)
+                c.set_source_rgba(*_dolgu(d), 1)
+                c.fill_preserve()
+                c.set_source_rgba(*_kenar(d), 0.55)
+                c.set_line_width(2.5)
+                c.stroke()
+                if bu >= 1:
+                    for wx, wy, ph, br in b["pen"]:
+                        a = br * (0.55 + 0.45 * math.sin(t * 0.9 + ph * 12)) * min(1.0, (ue - 0.6) / 0.4)
+                        if a > 0:
+                            c.set_source_rgba(1.0, 0.82, 0.5, 0.75 * a)
+                            c.rectangle(wx, wy, 7, 11)
+                            c.fill()
+        elif tur == "yildiz":
+            g = _katman_geo(k, ep)
+            for x, y, rr, ph in g["y"]:
+                a = ue * (0.35 + 0.65 * (0.5 + 0.5 * math.sin(t * 1.6 + ph)))
+                c.set_source_rgba(0.85, 0.9, 1.0, 0.8 * a)
+                c.arc(x, y, rr, 0, 2 * math.pi)
+                c.fill()
+        elif tur == "ay":
+            x, y, r_ = k["x"], k["y"], k.get("r", 100)
+            gl = cairo.RadialGradient(x, y, r_ * 0.7, x, y, r_ * 4.2)
+            gl.add_color_stop_rgba(0, 0.75, 0.85, 1.0, 0.30 * ue)
+            gl.add_color_stop_rgba(1, 0.75, 0.85, 1.0, 0.0)
+            c.set_source(gl)
+            c.arc(x, y, r_ * 4.2, 0, 2 * math.pi)
+            c.fill()
+            if ue > 0.55:
+                fa = (ue - 0.55) / 0.45
+                c.set_source_rgba(0.93, 0.96, 1.0, 0.92 * fa)
+                c.arc(x, y, r_, 0, 2 * math.pi)
+                c.fill()
+                # krater lekeleri
+                for dx, dy, rr in ((-0.3, -0.2, 0.22), (0.25, 0.25, 0.3), (0.1, -0.45, 0.14)):
+                    c.set_source_rgba(0.72, 0.78, 0.9, 0.5 * fa)
+                    c.arc(x + dx * r_, y + dy * r_, rr * r_, 0, 2 * math.pi)
+                    c.fill()
+            c.set_source_rgba(1, 1, 1, 0.95)
+            c.set_line_width(5)
+            c.arc(x, y, r_, -math.pi / 2, -math.pi / 2 + 2 * math.pi * ue)
+            c.stroke()
+        elif tur == "agac":
+            c.set_source_rgba(*_dolgu(d), 1)
+            c.set_line_cap(cairo.LINE_CAP_ROUND)
+            for j, ax in enumerate(k["x"]):
+                r = _rnd.Random(k.get("tohum", 1) * 31 + j)
+                c.set_source_rgba(*_dolgu(d), 1)
+                _agac(c, ax, k["y"] + 30, r.uniform(-0.08, 0.08), k.get("uz", 200), 6, ue, r)
+        c.restore()
+
+
+def kor_ciz(c, ep, t):
+    """ön plan: bulanık, büyük, hızlı süzülen ateşböcekleri/toz (en yakın katman, figürün önünde)."""
+    n = ep.get("kor", 0)
+    if not n:
+        return
+    r = _rnd.Random(77)
+    a_in = ease(t / 2.0)
+    for i in range(n):
+        bx, by = r.uniform(0, W), r.uniform(500, 1500)
+        hz = r.uniform(20, 70)
+        rr = r.uniform(4, 11)
+        ph = r.uniform(0, 6.28)
+        x = (bx - hz * t * 0.6 + 40 * math.sin(t * 0.7 + ph)) % (W + 200) - 100
+        y = by - 14 * t * (0.4 + (i % 3) * 0.3) + 26 * math.sin(t * 0.9 + ph * 2)
+        y = 500 + (y - 500) % 1000
+        a = a_in * (0.25 + 0.4 * (0.5 + 0.5 * math.sin(t * 1.8 + ph)))
+        gl = cairo.RadialGradient(x, y, 0, x, y, rr * 3.2)
+        gl.add_color_stop_rgba(0, 1.0, 0.92, 0.65, 0.9 * a)
+        gl.add_color_stop_rgba(1, 1.0, 0.92, 0.65, 0.0)
+        c.set_source(gl)
+        c.arc(x, y, rr * 3.2, 0, 2 * math.pi)
+        c.fill()
+
+
 def sahne(c, ep, t):
     isik_ciz(c, ep, t)
     konum = {}
@@ -264,7 +472,34 @@ def sahne(c, ep, t):
     nesne_ciz(c, ep, t, konum)
     for ad, o in ep["oyuncular"].items():
         g = o.get("gor", [0, 999])
-        if g[0] <= t < g[1]:
+        if not (g[0] <= t < g[1]):
+            continue
+        bel = o.get("belir")  # [t0, t1]: ışıkla çizilerek (aşağıdan yukarı) belirir
+        if bel and t < bel[1]:
+            u = max(0.0, min(1.0, (t - bel[0]) / max(1e-6, bel[1] - bel[0])))
+            if u <= 0:
+                continue
+            ts, tc = yeni()
+            xx, yy = oyuncu_ciz(tc, ad, o, t)
+            ye = (yy + 40) - 470 * ease(u)
+            c.save()
+            c.rectangle(0, ye, W, H)
+            c.clip()
+            c.set_source_surface(ts, 0, 0)
+            c.paint()
+            c.restore()
+            c.set_source_rgba(1, 1, 1, 0.9)
+            c.set_line_width(4)
+            c.move_to(xx - 90, ye)
+            c.line_to(xx + 90, ye)
+            c.stroke()
+            lg = cairo.LinearGradient(0, ye - 26, 0, ye + 2)
+            lg.add_color_stop_rgba(0, 1, 1, 1, 0)
+            lg.add_color_stop_rgba(1, 0.7, 0.85, 1, 0.10)
+            c.set_source(lg)
+            c.rectangle(xx - 90, ye - 26, 180, 28)
+            c.fill()
+        else:
             oyuncu_ciz(c, ad, o, t)
 
 
@@ -292,10 +527,13 @@ def dunya(ep, t):
     sf, c = yeni()
     c.set_source_rgb(*SIYAH)
     c.paint()
+    if ep.get("katman"):
+        katman_ciz(c, ep, t)
     ss, sc = yeni()
     sahne(sc, ep, t)
     c.set_source_surface(ss, 0, 0)
     c.paint()
+    kor_ciz(c, ep, t)
     if not ep.get("su_y"):
         c.save()
         c.rectangle(0, ZEMIN, W, H - ZEMIN)
