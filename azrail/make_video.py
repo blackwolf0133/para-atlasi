@@ -8,6 +8,8 @@ from playwright.sync_api import sync_playwright
 
 here = Path(__file__).resolve().parent
 cfg = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); out_path = sys.argv[2]
+if 'sahne' in cfg:   # 902+ sahneli bölümler
+    import runpy; runpy.run_path(str(Path(__file__).with_name('make_scene.py')), run_name='__main__'); sys.exit()
 models = Path.home() / '.cache' / 'kokoro'; models.mkdir(parents=True, exist_ok=True)
 base = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 for name in ('kokoro-v1.0.onnx', 'voices-v1.0.bin'):

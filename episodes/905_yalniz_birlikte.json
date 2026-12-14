@@ -1,0 +1,53 @@
+{
+ "id": "905",
+ "title": "Yalnız mı, birlikte mi?",
+ "slot": "21:00",
+ "sahne": "tas",
+ "lines": [
+  [
+   "adam",
+   "I will handle it. Stay out of this.",
+   "Ben hallederim, sen karışma."
+  ],
+  [
+   "kadin",
+   "Fine. Push it alone.",
+   "İyi, tek başına it."
+  ],
+  [
+   "kadin2",
+   "Is it heavy? Come, let us push together.",
+   "Ağır mı? Ver, birlikte itelim."
+  ],
+  [
+   "adam2",
+   "With you, it feels light.",
+   "Seninle hafifledi."
+  ]
+ ],
+ "video_basligi": "FACTS",
+ "son_soz": {
+  "satirlar": [
+   "Yanındakini hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@kim.hakli.tr",
+  "en": [
+   "We reminded you who is beside you,",
+   "spare us a follow."
+  ]
+ },
+ "etiket_sabit": true,
+ "son_bekle": 1.2,
+ "uretici": "azrail",
+ "ig_ses": "yok",
+ "caption": "Life is heavy. Are you pushing it alone or together?\nSend this to someone who needs to see it.\n\nHayat ağır. Yalnız mı itiyorsun, birlikte mi?\nYanındakine gönder.",
+ "hashtags": [
+  "#facts",
+  "#lifelessons",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "AI-generated animation and voices. Fictional story. / Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

@@ -214,7 +214,7 @@ def caption(ep):
     if ep.get("slot") == OZEL_SLOT and not ep.get("hashtags"):  # 21:00 videoları etiketsiz çıkmasın
         ep = {**ep, "hashtags": ['#facts', '#lifelessons', '#viral', '#reels', '#keşfet'], "etiket_sabit": True}
     ek = "\n\nBunu görmesi gereken birine gönder 👇"
-    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{etiketler(ep)}"
+    return f"{ep['caption']}{ek}\n\n{ep.get('not', AI_NOTE)}\n\n{etiketler(ep)}"
 
 
 def cmd_caption(a):

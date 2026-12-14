@@ -1,0 +1,58 @@
+{
+ "id": "902",
+ "title": "Bir saatin kaç para?",
+ "slot": "21:00",
+ "sahne": "baba",
+ "lines": [
+  [
+   "cocuk",
+   "Daddy, how much is one hour of your time?",
+   "Baba, bir saatin kaç para?"
+  ],
+  [
+   "adam",
+   "Why do you ask? I am busy.",
+   "Neden sordun? İşim var."
+  ],
+  [
+   "cocuk",
+   "I have some money in my piggy bank.",
+   "Kumbaramda biraz param var."
+  ],
+  [
+   "adam",
+   "What do you want to buy?",
+   "Ne alacaksın?"
+  ],
+  [
+   "cocuk",
+   "One hour of you.",
+   "Senin bir saatini."
+  ]
+ ],
+ "video_basligi": "FACTS",
+ "son_soz": {
+  "satirlar": [
+   "Çocuğunu hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@kim.hakli.tr",
+  "en": [
+   "We reminded you of your child,",
+   "spare us a follow."
+  ]
+ },
+ "etiket_sabit": true,
+ "son_bekle": 1.6,
+ "uretici": "azrail",
+ "ig_ses": "yok",
+ "caption": "What your child wants from you is not expensive.\nWhen did you last close the laptop?\nSend this to someone who needs to see it.\n\nÇocuğunun senden istediği şey pahalı değil.\nEn son ne zaman işi bırakıp yanına oturdun?",
+ "hashtags": [
+  "#facts",
+  "#lifelessons",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "AI-generated animation and voices. Fictional story. / Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

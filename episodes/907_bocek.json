@@ -1,0 +1,61 @@
+{
+ "id": "907",
+ "title": "Ben varken korkma",
+ "slot": "21:00",
+ "sahne": "bocek",
+ "lines": [
+  [
+   "kadin",
+   "There is a cockroach in the kitchen!",
+   "Mutfakta böcek var!"
+  ],
+  [
+   "adam",
+   "Do not be afraid. I am here.",
+   "Ben varken korkma."
+  ],
+  [
+   "adam",
+   "It flies! This one flies!",
+   "Uçuyor! Bu uçuyor!"
+  ],
+  [
+   "kadin",
+   "I thought you were here?",
+   "Hani sen vardın?"
+  ],
+  [
+   "azrail",
+   "Even I would not go in there.",
+   "Ben bile girmem oraya."
+  ]
+ ],
+ "video_basligi": "FACTS",
+ "son_soz": {
+  "satirlar": [
+   "Güldürdük,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@kim.hakli.tr",
+  "en": [
+   "We made you laugh,",
+   "spare us a follow."
+  ]
+ },
+ "etiket_sabit": true,
+ "aralar": {
+  "2": 1.2,
+  "4": 0.6
+ },
+ "uretici": "azrail",
+ "ig_ses": "yok",
+ "caption": "Who handles the bugs at your place? 😄\nSend this to someone who needs to see it.\n\nEvde böceğe ilk kim gider? 😄\nO kişiye gönder.",
+ "hashtags": [
+  "#facts",
+  "#lifelessons",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "AI-generated animation and voices. Fictional story. / Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

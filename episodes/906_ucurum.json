@@ -1,0 +1,52 @@
+{
+ "id": "906",
+ "title": "Herkes gidiyor diye",
+ "slot": "21:00",
+ "sahne": "ucurum",
+ "lines": [
+  [
+   "adam",
+   "Stop! Look where you are going!",
+   "Durun! Önünüze bakın!"
+  ],
+  [
+   "a1",
+   "Everyone is going, so it must be the right way.",
+   "Herkes gidiyor, demek doğru yol."
+  ],
+  [
+   "adam",
+   "A road is not right just because everyone walks it.",
+   "Herkesin gitmesi onu doğru yapmaz."
+  ],
+  [
+   "a2",
+   "Wait. Where am I?",
+   "Bir dakika. Ben neredeyim?"
+  ]
+ ],
+ "video_basligi": "FACTS",
+ "son_soz": {
+  "satirlar": [
+   "Başını kaldırdın,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@kim.hakli.tr",
+  "en": [
+   "You looked up,",
+   "spare us a follow."
+  ]
+ },
+ "etiket_sabit": true,
+ "uretici": "azrail",
+ "ig_ses": "yok",
+ "caption": "A road is not right just because everyone walks it.\nSend this to someone who needs to see it.\n\nHerkesin gitmesi o yolu doğru yapmaz.\nBaşını kaldır.",
+ "hashtags": [
+  "#facts",
+  "#lifelessons",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "AI-generated animation and voices. Fictional story. / Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

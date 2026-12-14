@@ -1,0 +1,55 @@
+{
+ "id": "903",
+ "title": "Aynı gece, iki karşılama",
+ "slot": "21:00",
+ "sahne": "ev",
+ "lines": [
+  [
+   "kadin",
+   "Where were you? Late again?",
+   "Neredeydin? Yine mi geç kaldın?"
+  ],
+  [
+   "adam",
+   "I wish I had not come home.",
+   "Keşke gelmeseydim."
+  ],
+  [
+   "kadin2",
+   "You look tired. Come, I made tea.",
+   "Yorulmuşsun. Gel, çay koydum."
+  ],
+  [
+   "adam2",
+   "I am so glad I have a home.",
+   "İyi ki evim var."
+  ]
+ ],
+ "video_basligi": "FACTS",
+ "son_soz": {
+  "satirlar": [
+   "Evdekini hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@kim.hakli.tr",
+  "en": [
+   "We reminded you of home,",
+   "spare us a follow."
+  ]
+ },
+ "etiket_sabit": true,
+ "aralar": {
+  "2": 0.8
+ },
+ "uretici": "azrail",
+ "ig_ses": "yok",
+ "caption": "What are your first words to someone who comes home tired?\nSend this to someone who needs to see it.\n\nYorgun gelen birine ilk sözün ne?\nBunu evdekine gönder.",
+ "hashtags": [
+  "#facts",
+  "#lifelessons",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "AI-generated animation and voices. Fictional story. / Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}
