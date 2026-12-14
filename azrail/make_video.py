@@ -56,9 +56,12 @@ with tempfile.TemporaryDirectory() as tmp:
                 g.fillStyle = 'rgba(8,8,12,.9)'; g.fillRect(0, 0, 1080, 1920);
                 g.fillStyle = '#f4efe4'; g.font = 'bold 68px Georgia, serif';
                 S.satirlar.forEach((l, i) => g.fillText(l, 540, 720 + i * 100, 980));
-                const y = 720 + S.satirlar.length * 100 + 110;
+                let son = 720 + S.satirlar.length * 100;
+                if (S.en) { g.fillStyle = '#b9c4cc'; g.font = 'italic 48px Georgia, serif';
+                  S.en.forEach((l, i) => g.fillText(l, 540, son + 20 + i * 68, 980)); son += 20 + S.en.length * 68; }
+                const y = son + 110;
                 g.fillStyle = '#ffe27a'; g.beginPath(); g.roundRect(310, y - 66, 460, 132, 66); g.fill();
-                g.fillStyle = '#14100e'; g.font = 'bold 62px "DejaVu Sans", sans-serif'; g.fillText('TAKİP ET', 540, y + 3);
+                g.fillStyle = '#14100e'; g.font = 'bold 62px "DejaVu Sans", sans-serif'; g.fillText(S.en ? 'TAKİP ET · FOLLOW' : 'TAKİP ET', 540, y + 3, 420);
                 g.fillStyle = '#f4efe4'; g.font = '46px "DejaVu Sans", sans-serif'; g.fillText(S.hesap, 540, y + 150);
                 g.restore(); return c.toDataURL('image/jpeg', .92);
               };
