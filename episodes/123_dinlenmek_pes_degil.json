@@ -1,0 +1,338 @@
+{
+ "id": "123",
+ "stil": "gece",
+ "title": "Dinlenmek pes etmek değil",
+ "duygu": "motivasyon",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.8,
+   "DURMADAN|YÜRÜDÜN."
+  ],
+  [
+   4.1,
+   8.6,
+   "VE BİR YERDE|GÜCÜN BİTTİ."
+  ],
+  [
+   9.4,
+   14.4,
+   "BİRAZ DURMAK|VAZGEÇMEK DEĞİL."
+  ],
+  [
+   15.0,
+   20.8,
+   "NEFES AL.|YOL SENİ BEKLER."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 80,
+   "y0": 620,
+   "y1": 900,
+   "tohum": 41
+  },
+  {
+   "tur": "ay",
+   "derinlik": 0.0,
+   "ciz": [
+    0.3,
+    3.0
+   ],
+   "x": 820,
+   "y": 600,
+   "r": 70
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.15,
+   "ciz": [
+    0.6,
+    3.4
+   ],
+   "y": 1020,
+   "amp": 160,
+   "kayma": 4,
+   "tohum": 23
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.6,
+   "ciz": [
+    1.8,
+    4.2
+   ],
+   "y": 1190,
+   "amp": 110,
+   "kayma": 12,
+   "tohum": 27
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "a": {
+   "renk": "b",
+   "belir": [
+    0.3,
+    1.5
+   ],
+   "iz": [
+    [
+     0,
+     1.6,
+     "dur",
+     140,
+     140,
+     "duz",
+     1
+    ],
+    [
+     1.6,
+     6.0,
+     "yuru",
+     140,
+     620,
+     "duz",
+     1
+    ],
+    [
+     6.0,
+     7.6,
+     "cok",
+     620,
+     620,
+     "uzgun",
+     1
+    ],
+    [
+     7.6,
+     9.4,
+     "otur",
+     620,
+     620,
+     "uzgun",
+     1
+    ],
+    [
+     9.4,
+     13.8,
+     "yat",
+     620,
+     620,
+     "duz",
+     1
+    ],
+    [
+     13.8,
+     15.6,
+     "otur",
+     620,
+     620,
+     "gulumse",
+     1
+    ],
+    [
+     15.6,
+     16.4,
+     "dur",
+     620,
+     620,
+     "gulumse",
+     1
+    ],
+    [
+     16.4,
+     19.4,
+     "kos",
+     620,
+     880,
+     "sevinc",
+     1
+    ],
+    [
+     19.4,
+     21,
+     "sev",
+     880,
+     880,
+     "sevinc",
+     1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   6,
+   1.0,
+   1.05,
+   540
+  ],
+  [
+   6,
+   14,
+   1.05,
+   1.14,
+   560
+  ],
+  [
+   14,
+   21,
+   1.14,
+   1.0,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   1.8,
+   "step_stone",
+   -17
+  ],
+  [
+   2.65,
+   "step_stone",
+   -17
+  ],
+  [
+   3.5,
+   "step_stone",
+   -17
+  ],
+  [
+   4.35,
+   "step_stone",
+   -17
+  ],
+  [
+   5.2,
+   "step_stone",
+   -17
+  ],
+  [
+   16.5,
+   "step_stone",
+   -17
+  ],
+  [
+   17.35,
+   "step_stone",
+   -17
+  ],
+  [
+   18.2,
+   "step_stone",
+   -17
+  ],
+  [
+   19.05,
+   "step_stone",
+   -17
+  ],
+  [
+   7.6,
+   "cloth_rustle",
+   -10
+  ],
+  [
+   15.6,
+   "rise_air",
+   -14
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 60,
+  "bolumler": [
+   [
+    0,
+    9.4,
+    "minor",
+    0.35
+   ],
+   [
+    9.4,
+    15.6,
+    "minor",
+    0.2
+   ],
+   [
+    15.6,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Yorulunca ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "bırakma,",
+     "a"
+    ]
+   ],
+   [
+    [
+     "biraz ",
+     "n"
+    ],
+    [
+     "dinlen.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Gücün bittiği yerde biraz durmak vazgeçmek değildir. Nefes al, sonra devam et.",
+ "hashtags": [
+  "#yorgunluk",
+  "#pesetme",
+  "#kendineiyibak"
+ ],
+ "nesneler": [
+  {
+   "tur": "sandalye",
+   "x": 620,
+   "gor": [
+    7.6,
+    9.4
+   ]
+  },
+  {
+   "tur": "sandalye",
+   "x": 620,
+   "gor": [
+    13.8,
+    15.6
+   ]
+  }
+ ],
+ "skip": true
+}

@@ -1,0 +1,298 @@
+{
+ "id": "119",
+ "stil": "gece",
+ "title": "Sessizce yanına oturan",
+ "duygu": "duygusal",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.6,
+   "BAZI GÜNLER|KONUŞAMAZSIN."
+  ],
+  [
+   3.9,
+   8.6,
+   "HERKES|NEDEN DİYE SORAR."
+  ],
+  [
+   9.2,
+   14.4,
+   "BİRİ GELİR,|HİÇBİR ŞEY SORMAZ."
+  ],
+  [
+   15.0,
+   20.8,
+   "SADECE|YANINA OTURUR."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 90,
+   "y0": 470,
+   "y1": 900,
+   "tohum": 21
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.2,
+   "ciz": [
+    0.6,
+    3.4
+   ],
+   "y": 1050,
+   "amp": 190,
+   "kayma": 3,
+   "tohum": 14
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.6,
+   "ciz": [
+    1.8,
+    4.2
+   ],
+   "y": 1200,
+   "amp": 90,
+   "kayma": 8,
+   "tohum": 6
+  },
+  {
+   "tur": "agac",
+   "derinlik": 0.95,
+   "ciz": [
+    2.4,
+    5.2
+   ],
+   "y": 1230,
+   "x": [
+    150
+   ],
+   "uz": 230,
+   "kayma": 0,
+   "tohum": 7
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "a": {
+   "renk": "b",
+   "belir": [
+    0.4,
+    2.0
+   ],
+   "iz": [
+    [
+     0,
+     9,
+     "otur",
+     430,
+     430,
+     "uzgun",
+     1
+    ],
+    [
+     9,
+     15.5,
+     "otur",
+     430,
+     430,
+     "uzgun",
+     1
+    ],
+    [
+     15.5,
+     21,
+     "otur",
+     430,
+     430,
+     "gulumse",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "g",
+   "gor": [
+    8.8,
+    30
+   ],
+   "iz": [
+    [
+     0,
+     9,
+     "dur",
+     1150,
+     1150,
+     "duz",
+     -1
+    ],
+    [
+     9,
+     13.6,
+     "yuru",
+     1150,
+     640,
+     "duz",
+     -1
+    ],
+    [
+     13.6,
+     14.6,
+     "dur",
+     640,
+     640,
+     "gulumse",
+     -1
+    ],
+    [
+     14.6,
+     21,
+     "otur",
+     640,
+     640,
+     "gulumse",
+     -1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   8,
+   1.0,
+   1.08,
+   430
+  ],
+  [
+   8,
+   15,
+   1.08,
+   1.0,
+   540
+  ],
+  [
+   15,
+   21,
+   1.0,
+   1.08,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   9.2,
+   "step_stone",
+   -17
+  ],
+  [
+   10.05,
+   "step_stone",
+   -17
+  ],
+  [
+   10.9,
+   "step_stone",
+   -17
+  ],
+  [
+   11.75,
+   "step_stone",
+   -17
+  ],
+  [
+   12.6,
+   "step_stone",
+   -17
+  ],
+  [
+   14.6,
+   "cloth_rustle",
+   -10
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 60,
+  "bolumler": [
+   [
+    0,
+    9,
+    "minor",
+    0.3
+   ],
+   [
+    9,
+    27,
+    "major",
+    0.75
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "İyi dost ",
+     "g"
+    ],
+    [
+     "soru",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yağdırmaz.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Yanında ",
+     "n"
+    ],
+    [
+     "kalır.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Bazı günler anlatacak gücün olmaz. İyi ki neden diye sormadan yanına oturan biri var.",
+ "hashtags": [
+  "#dostluk",
+  "#arkadaşlık",
+  "#yanında"
+ ],
+ "nesneler": [
+  {
+   "tur": "sandalye",
+   "x": 430
+  },
+  {
+   "tur": "sandalye",
+   "x": 640
+  }
+ ],
+ "skip": true
+}

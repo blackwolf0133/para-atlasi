@@ -1,0 +1,297 @@
+{
+ "id": "120",
+ "title": "Azarlanan çalışan mı, takdir edilen mi?",
+ "duygu": "dusunceli",
+ "kanca": [
+  "Aynı hatayı",
+  "yaptı iki çalışan."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "AY",
+  "bas": 1,
+  "son": 18,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "AZARLANAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.0,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.3,
+     0.3
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     9.0
+    ],
+    "poz": "cok",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "uzgun",
+    "balon": "Herkesin önünde..."
+   },
+   {
+    "t": [
+     9.0,
+     12.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0.3,
+     0.42
+    ],
+    "yuz": "duz",
+    "balon": "Sadece mesai dolsun"
+   },
+   {
+    "t": [
+     12.0,
+     14.5
+    ],
+    "poz": "otur",
+    "p": [
+     0.42,
+     0.42
+    ],
+    "yuz": "dusunuyor",
+    "balon": "İlan bakıyorum"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.42,
+     0.42
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "ÖNERDİĞİ FİKİR",
+   "anahtar": [
+    [
+     2.8,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6.4,
+     3
+    ],
+    [
+     14.5,
+     3
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "YOL GÖSTERİLEN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.0,
+     6.4
+    ],
+    "poz": "dus",
+    "p": [
+     0.3,
+     0.3
+    ]
+   },
+   {
+    "t": [
+     6.4,
+     9.0
+    ],
+    "poz": "dusun",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Birlikte çözelim"
+   },
+   {
+    "t": [
+     9.0,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.3,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "ÖNERDİĞİ FİKİR",
+   "anahtar": [
+    [
+     2.8,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     14.5,
+     47
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı iş. Aynı hata."
+  ],
+  [
+   3.0,
+   6.3,
+   "İkisi de yanlış yaptı."
+  ],
+  [
+   6.8,
+   10.3,
+   "Birine bağırdılar.|Birine yol gösterdiler."
+  ],
+  [
+   10.8,
+   14.3,
+   "Biri sustu.|Biri fikir üretti."
+  ],
+  [
+   14.8,
+   18.0,
+   "18. ay."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Azar ",
+     "a"
+    ],
+    [
+     "işi",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yaptırır belki.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Güven ",
+     "b"
+    ],
+    [
+     "ise",
+     "n"
+    ]
+   ],
+   [
+    [
+     "sahiplendirir.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı hata, iki farklı tepki. Biri herkesin önünde azarlandı ve sustu. Birine yol gösterildi, işi sahiplendi.",
+ "hashtags": [
+  "#işhayatı",
+  "#patron",
+  "#liderlik"
+ ]
+}

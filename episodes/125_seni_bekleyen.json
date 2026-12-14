@@ -1,0 +1,412 @@
+{
+ "id": "125",
+ "stil": "gece",
+ "title": "Yanında yavaşlayan",
+ "duygu": "sevgi",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.8,
+   "BERABER|YOLA ÇIKTINIZ."
+  ],
+  [
+   4.1,
+   8.6,
+   "BİR GÜN|SEN YORULDUN."
+  ],
+  [
+   9.2,
+   14.4,
+   "O, İLERİ GİDEBİLİRDİ.|GERİ DÖNDÜ."
+  ],
+  [
+   15.0,
+   20.8,
+   "ÇÜNKÜ VARMAK DEĞİL,|BİRLİKTE VARMAK."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 70,
+   "y0": 470,
+   "y1": 880,
+   "tohum": 51
+  },
+  {
+   "tur": "ay",
+   "derinlik": 0.0,
+   "ciz": [
+    0.3,
+    3.0
+   ],
+   "x": 540,
+   "y": 680,
+   "r": 110
+  },
+  {
+   "tur": "sehir",
+   "derinlik": 0.35,
+   "ciz": [
+    1.2,
+    5.0
+   ],
+   "y": 1160,
+   "hmin": 80,
+   "hmax": 280,
+   "kayma": 7,
+   "tohum": 33
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.65,
+   "ciz": [
+    1.8,
+    4.2
+   ],
+   "y": 1205,
+   "amp": 80,
+   "kayma": 14,
+   "tohum": 37
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "a": {
+   "renk": "b",
+   "belir": [
+    0.3,
+    1.6
+   ],
+   "iz": [
+    [
+     0,
+     2.0,
+     "dur",
+     150,
+     150,
+     "gulumse",
+     1
+    ],
+    [
+     2.0,
+     4.6,
+     "yuru",
+     150,
+     330,
+     "gulumse",
+     1
+    ],
+    [
+     4.6,
+     13.8,
+     "cok",
+     330,
+     330,
+     "uzgun",
+     1
+    ],
+    [
+     13.8,
+     15.4,
+     "dur",
+     330,
+     330,
+     "sasirmis",
+     1
+    ],
+    [
+     15.4,
+     19.0,
+     "yuru",
+     330,
+     672,
+     "gulumse",
+     1
+    ],
+    [
+     19.0,
+     21,
+     "dur",
+     672,
+     672,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "a",
+   "belir": [
+    0.3,
+    1.6
+   ],
+   "iz": [
+    [
+     0,
+     2.0,
+     "dur",
+     270,
+     270,
+     "gulumse",
+     1
+    ],
+    [
+     2.0,
+     8.6,
+     "yuru",
+     270,
+     860,
+     "gulumse",
+     1
+    ],
+    [
+     8.6,
+     10.0,
+     "dur",
+     860,
+     860,
+     "sasirmis",
+     -1
+    ],
+    [
+     10.0,
+     13.8,
+     "yuru",
+     860,
+     450,
+     "duz",
+     -1
+    ],
+    [
+     13.8,
+     15.4,
+     "dur",
+     450,
+     450,
+     "gulumse",
+     -1
+    ],
+    [
+     15.4,
+     19.0,
+     "yuru",
+     450,
+     780,
+     "gulumse",
+     1
+    ],
+    [
+     19.0,
+     21,
+     "dur",
+     780,
+     780,
+     "sevinc",
+     -1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   8,
+   1.0,
+   1.04,
+   540
+  ],
+  [
+   8,
+   15,
+   1.04,
+   1.1,
+   440
+  ],
+  [
+   15,
+   21,
+   1.1,
+   1.0,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   2.2,
+   "step_stone",
+   -17
+  ],
+  [
+   3.05,
+   "step_stone",
+   -17
+  ],
+  [
+   3.9,
+   "step_stone",
+   -17
+  ],
+  [
+   4.75,
+   "step_stone",
+   -17
+  ],
+  [
+   5.6,
+   "step_stone",
+   -17
+  ],
+  [
+   6.45,
+   "step_stone",
+   -17
+  ],
+  [
+   7.3,
+   "step_stone",
+   -17
+  ],
+  [
+   8.15,
+   "step_stone",
+   -17
+  ],
+  [
+   10.2,
+   "step_stone",
+   -17
+  ],
+  [
+   11.05,
+   "step_stone",
+   -17
+  ],
+  [
+   11.9,
+   "step_stone",
+   -17
+  ],
+  [
+   12.75,
+   "step_stone",
+   -17
+  ],
+  [
+   13.6,
+   "step_stone",
+   -17
+  ],
+  [
+   15.6,
+   "step_stone",
+   -17
+  ],
+  [
+   16.45,
+   "step_stone",
+   -17
+  ],
+  [
+   17.3,
+   "step_stone",
+   -17
+  ],
+  [
+   18.15,
+   "step_stone",
+   -17
+  ],
+  [
+   19.1,
+   "success_triad",
+   -10
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 66,
+  "bolumler": [
+   [
+    0,
+    4.6,
+    "major",
+    0.55
+   ],
+   [
+    4.6,
+    10,
+    "minor",
+    0.3
+   ],
+   [
+    10,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Hızlı giden ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "çok olur.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Bekleyen ",
+     "n"
+    ],
+    [
+     "az.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Sen yorulduğunda ileri gidebilirdi ama geri döndü. Gerçek yol arkadaşı yanında yavaşlamayı bilir.",
+ "hashtags": [
+  "#sevgi",
+  "#ilişki",
+  "#yolarkadaşı"
+ ],
+ "nesneler": [
+  {
+   "tur": "kalp",
+   "x": 726,
+   "y": 820,
+   "gor": [
+    19.2,
+    30
+   ]
+  }
+ ],
+ "skip": true
+}

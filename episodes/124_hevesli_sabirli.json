@@ -1,0 +1,217 @@
+{
+ "id": "124",
+ "title": "Bir gecede mi, her gün mü?",
+ "duygu": "motivasyon",
+ "kanca": [
+  "Aynı kitabı",
+  "bitirmek istediler."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 30,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "BİR GECEDE",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.5
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.45
+    ],
+    "yuz": "sevinc",
+    "balon": "Bu gece biter!"
+   },
+   {
+    "t": [
+     6.5,
+     8.0
+    ],
+    "poz": "dus",
+    "p": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "t": [
+     8.0,
+     11.5
+    ],
+    "poz": "otur",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "uzgun",
+    "balon": "Biraz ara vereyim"
+   },
+   {
+    "t": [
+     11.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "dusunuyor"
+   }
+  ],
+  "deger": {
+   "etiket": "SAYFA",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.5,
+     140
+    ],
+    [
+     14.5,
+     140
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "HER GÜN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "duz",
+    "balon": "Günde on sayfa"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "SAYFA",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     14.5,
+     300
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı kitap. 300 sayfa."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri hızla öne geçti."
+  ],
+  [
+   6.8,
+   10.3,
+   "Sonra yoruldu.|Kitap rafa döndü."
+  ],
+  [
+   10.8,
+   14.3,
+   "Diğeri hiç acele etmedi."
+  ],
+  [
+   14.8,
+   18.0,
+   "30. gün."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Büyük heves ",
+     "a"
+    ]
+   ],
+   [
+    [
+     "çabuk söner.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Küçük adım ",
+     "b"
+    ]
+   ],
+   [
+    [
+     "bitirir.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı kitap, aynı heves. Biri bir gecede bitirmek istedi, biri her gün on sayfa okudu.",
+ "hashtags": [
+  "#alışkanlık",
+  "#istikrar",
+  "#kitap"
+ ]
+}

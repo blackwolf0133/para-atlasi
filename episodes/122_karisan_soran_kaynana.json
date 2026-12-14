@@ -1,0 +1,267 @@
+{
+ "id": "122",
+ "title": "Karışan kaynana mı, soran kaynana mı?",
+ "duygu": "duygusal",
+ "kanca": [
+  "İki gelin",
+  "aynı gün taşındı."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YIL",
+  "bas": 1,
+  "son": 10,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "KARIŞILAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     6.0,
+     9.0
+    ],
+    "poz": "dur",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "sasirmis",
+    "balon": "Perde öyle olmaz!"
+   },
+   {
+    "t": [
+     9.0,
+     12.0
+    ],
+    "poz": "it",
+    "p": [
+     0.3,
+     0.45
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     12.0,
+     14.5
+    ],
+    "poz": "cok",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "uzgun",
+    "balon": "Bayramda görüşürüz"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "AÇILAN KAPI",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     52
+    ],
+    [
+     14.5,
+     55
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "DANIŞILAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     6.0,
+     9.0
+    ],
+    "poz": "dur",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "gulumse",
+    "balon": "Sen nasıl istersen"
+   },
+   {
+    "t": [
+     9.0,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.3,
+     1
+    ],
+    "yuz": "gulumse",
+    "balon": "Anne, bir çay?"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "AÇILAN KAPI",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     90
+    ],
+    [
+     14.5,
+     520
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı mahalle. Aynı gün."
+  ],
+  [
+   3.0,
+   5.8,
+   "İki yeni ev kuruldu."
+  ],
+  [
+   6.2,
+   9.0,
+   "Birine akıl verildi.|Birine fikri soruldu."
+  ],
+  [
+   9.4,
+   14.3,
+   "Biri kapıdan soğudu.|Biri kendi çağırdı."
+  ],
+  [
+   14.8,
+   18.0,
+   "10 yıl sonra."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Karışan ",
+     "a"
+    ]
+   ],
+   [
+    [
+     "uzaklaştırır.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Soran ",
+     "b"
+    ]
+   ],
+   [
+    [
+     "yakınlaştırır.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "İki yeni gelin, aynı gün. Birinin evine hep karışıldı, birine hep fikri soruldu. Yıllar sonra kapılar farklı açılıyor.",
+ "hashtags": [
+  "#kaynana",
+  "#gelin",
+  "#aile"
+ ]
+}

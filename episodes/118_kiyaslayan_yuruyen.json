@@ -1,0 +1,253 @@
+{
+ "id": "118",
+ "title": "Kıyaslayan mı, yoluna bakan mı?",
+ "duygu": "motivasyon",
+ "kanca": [
+  "Aynı gün",
+  "yola çıktılar."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "AY",
+  "bas": 1,
+  "son": 12,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "KIYASLAYAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.0
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.0,
+     8.0
+    ],
+    "poz": "dur",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "sasirmis",
+    "balon": "O benden önde"
+   },
+   {
+    "t": [
+     8.0,
+     9.4
+    ],
+    "poz": "kos",
+    "p": [
+     0.3,
+     0.45
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     9.4,
+     10.6
+    ],
+    "poz": "dus",
+    "p": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "t": [
+     10.6,
+     14.5
+    ],
+    "poz": "cok",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "uzgun",
+    "balon": "Yetişemem ki"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "HEVES",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     100
+    ],
+    [
+     8,
+     60
+    ],
+    [
+     10.6,
+     30
+    ],
+    [
+     14.5,
+     5
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "YOLUNA BAKAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     1
+    ],
+    "yuz": "gulumse",
+    "balon": "Dünkü benden iyiyim"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "HEVES",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     60
+    ],
+    [
+     8,
+     75
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı hedef. Aynı yol."
+  ],
+  [
+   3.0,
+   6.4,
+   "Biri yanına bakıyor.|Biri önüne."
+  ],
+  [
+   6.8,
+   9.2,
+   "Başkası hep bir adım önde."
+  ],
+  [
+   9.6,
+   14.3,
+   "Yanına bakan tökezledi."
+  ],
+  [
+   14.8,
+   18.0,
+   "12. ay."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Kıyaslamak ",
+     "n"
+    ],
+    [
+     "yorar.",
+     "a"
+    ]
+   ],
+   [
+    [
+     "Kendi yoluna ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "bakan ",
+     "n"
+    ],
+    [
+     "varır.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı hedef, aynı yol. Biri gözünü başkasından alamadı, biri sadece dünkü halini geçmeye çalıştı.",
+ "hashtags": [
+  "#kıyaslama",
+  "#özgüven",
+  "#motivasyon"
+ ]
+}
