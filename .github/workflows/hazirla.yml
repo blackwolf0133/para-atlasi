@@ -47,6 +47,11 @@ jobs:
           echo "Hazır olanlar: $READY"
           python daily.py status || true
           python daily.py pick-prepare
+      - name: Azrail üreticisi için araçlar
+        if: startsWith(steps.sec.outputs.id, '9')
+        run: |
+          pip install kokoro-onnx soundfile numpy playwright
+          python -m playwright install --with-deps chromium
       - name: Videoyu çiz
         if: steps.sec.outputs.id != ''
         env:
@@ -54,7 +59,11 @@ jobs:
         run: |
           ID="${{ steps.sec.outputs.id }}"
           mkdir -p out
-          python kader/uret.py "${{ steps.sec.outputs.path }}" "out/${ID}.mp4"
+          if grep -q '"uretici": "azrail"' "${{ steps.sec.outputs.path }}"; then
+            python azrail/make_video.py "${{ steps.sec.outputs.path }}" "out/${ID}.mp4"
+          else
+            python kader/uret.py "${{ steps.sec.outputs.path }}" "out/${ID}.mp4"
+          fi
           ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of default=nw=1 "out/${ID}.mp4"
       - name: Hazır sürümüne koy
         if: steps.sec.outputs.id != ''

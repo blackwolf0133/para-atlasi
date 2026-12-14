@@ -63,6 +63,9 @@ def ready_ids():
     return set(os.environ.get("READY", "").split())
 
 
+OZEL_SLOT = "21:00"  # yabancı sesli videolar: yalnız bu vakitte, "slot": "21:00" alanlı bölümler
+
+
 def cmd_status(_):
     q = queue()
     print(f"Sırada {len(q)} bölüm var.")
@@ -83,6 +86,12 @@ def cmd_pick_prepare(_):
     ready = ready_ids()
     ahead = int(os.environ.get("AHEAD", "4"))  # 14 Kasım: günde 3 paylaşım -> 2 günlük stok
     q = queue()
+    for path, ep in q:  # 21:00 bölümleri stok sayısına bakılmadan hazırlanır
+        if ep.get("slot") == OZEL_SLOT and ep["id"] not in ready:
+            set_output("id", ep["id"])
+            set_output("path", path)
+            return
+    q = [x for x in q if x[1].get("slot") != OZEL_SLOT]
     if sum(1 for _, ep in q if ep["id"] in ready) >= ahead:
         print(f"Önceden hazır {ahead} bölüm var, yeni üretim gerekmiyor.")
         set_output("id", "")
@@ -107,7 +116,12 @@ def cmd_pick_publish(_):
         set_output("id", "")
         return
     ready = ready_ids()
-    q = queue()
+    ozel = _slot == OZEL_SLOT
+    q = [x for x in queue() if (x[1].get("slot") == OZEL_SLOT) == ozel]
+    if not q and ozel:
+        print("21:00 için sırada yabancı video yok.")
+        set_output("id", "")
+        return
     if not q:
         print("::error::Sırada bölüm yok!")
         sys.exit(1)
@@ -174,6 +188,8 @@ GENEL_ETIKET = ["#keşfet"]
 
 def etiketler(ep):
     """En çok 5 etiket, tekrarsız: konu(2) + stil(2) + genel(1); eksik kalırsa konu etiketleriyle doldurulur."""
+    if ep.get("etiket_sabit"):
+        return " ".join(ep.get("hashtags", [])[:5])
     out = []
 
     def ekle(h):
