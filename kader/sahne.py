@@ -49,6 +49,15 @@ def poz_bagir(t):
     return poz_taban(torso=14, ua_f=60 + z, fa_f=40 + z, ua_b=-30, fa_b=-10, kalca=108)
 
 
+def poz_topla(t):
+    """çömelip yerden taş alıp kaldırma döngüsü (1.3 sn)."""
+    w = 0.5 - 0.5 * math.cos(2 * math.pi * (t % 1.3) / 1.3)   # 0: yerde, 1: kaldırdı
+    return poz_taban(torso=lerp(52, 22, w), ua_f=lerp(18, 70, w), fa_f=lerp(8, 150, w),
+                     ua_b=lerp(30, 60, w), fa_b=lerp(20, 140, w),
+                     th_f=lerp(82, 60, w), sh_f=lerp(-12, -6, w), th_b=lerp(70, 50, w), sh_b=lerp(-30, -20, w),
+                     kalca=lerp(60, 76, w))
+
+
 def poz_yat(t):
     return poz_taban(torso=0, ua_f=-170, fa_f=-175, ua_b=170, fa_b=175, kalca=108)
 
@@ -78,6 +87,8 @@ def oyuncu_ciz(c, ad, o, t, ayna=False):
         tepe = abs(math.sin(tl * 5)) * 26
     elif poz == "otur":
         pz = poz_otur(tl, bas_egik=8)
+    elif poz == "topla":
+        pz = poz_topla(tl + (0.4 if o.get("renk") == "g" else 0))
     elif poz == "saril":
         pz = poz_saril(tl)
     elif poz == "bagir":
@@ -102,6 +113,8 @@ def oyuncu_ciz(c, ad, o, t, ayna=False):
     # zemin kotu: "kule" üstündeyse
     if len(p) > 8:
         yg = p[8]
+    if o.get("kale_ust"):
+        yg = kale_ust_y(_EP[0], t)
     renk = RENKLER.get(o.get("renk", "n"), RENKLER["n"])
     if ayna:
         return x, yg, s, pz, yuz, renk, yon, rot, tepe
@@ -214,6 +227,10 @@ def nesne_ciz(c, ep, t, konum):
             masa(c, n["x"], ZEMIN, w=n.get("w", 260))
         elif tur == "kule":
             kule(c, n["x"], n["y"])
+        elif tur == "kale":
+            kale_ciz(c, ep, t, n)
+        elif tur == "gunes":
+            gunes_ciz(c, ep, t, n)
         elif tur == "kalp":
             a = ease((t - g[0]) / 0.4)
             kalp(c, n["x"], n["y"] - 20 * a, 34 * (0.6 + 0.4 * a), a)
@@ -236,6 +253,237 @@ def ust_yazi(c, ep, t):
                 kalan -= len(sr)
                 if parca:
                     metin(c, parca, W / 2, 290 + i * 66, 44, BEYAZ, aralik=4, alpha=a)
+
+
+
+# ------------------------------------------------------------------ "taşlardan kale" nesneleri
+KALE = dict(x=740, w=440, hw=380, kw=110, kh=520)
+
+
+def kale_ust_y(ep, t):
+    """Kale surunun o anki üst kotu (oyuncu 'kale_ust' ise üstünde durur)."""
+    for n in ep.get("nesneler", []):
+        if n["tur"] == "kale":
+            u = deger_t(n["ilerle"], t)
+            return ZEMIN - min(KALE["hw"], u * KALE["kh"])
+    return ZEMIN
+
+
+def _kale_yol(c):
+    x0 = KALE["x"] - KALE["w"] / 2
+    x1 = KALE["x"] + KALE["w"] / 2
+    kw, hw, kh = KALE["kw"], KALE["hw"], KALE["kh"]
+    pts = [(x0, ZEMIN)]
+    # sol kule
+    def dis(xa, xb, y, n):
+        out = []
+        st = (xb - xa) / n
+        for i in range(n):
+            a = xa + i * st
+            if i % 2 == 0:
+                out += [(a, y - 26), (a + st, y - 26)]
+            else:
+                out += [(a, y), (a + st, y)]
+        return out
+    pts += [(x0, ZEMIN - kh)] + dis(x0, x0 + kw, ZEMIN - kh, 5) + [(x0 + kw, ZEMIN - hw)]
+    pts += dis(x0 + kw, x1 - kw, ZEMIN - hw, 9)
+    pts += [(x1 - kw, ZEMIN - kh)] + dis(x1 - kw, x1, ZEMIN - kh, 5) + [(x1, ZEMIN)]
+    c.move_to(*pts[0])
+    for q in pts[1:]:
+        c.line_to(*q)
+    c.close_path()
+
+
+def kale_ciz(c, ep, t, n):
+    u = deger_t(n["ilerle"], t)
+    if u <= 0.001:
+        return
+    ytop = ZEMIN - u * KALE["kh"]
+    c.save()
+    c.rectangle(0, ytop - 30, W, H)
+    c.clip()
+    _kale_yol(c)
+    c.set_source_rgb(0.13, 0.14, 0.18)
+    c.fill_preserve()
+    c.save()
+    c.clip()
+    # taş örgüsü
+    x0 = KALE["x"] - KALE["w"] / 2 - 10
+    c.set_line_width(2.2)
+    c.set_source_rgba(0.55, 0.58, 0.68, 0.55)
+    y = ZEMIN
+    r = 0
+    while y > ZEMIN - KALE["kh"] - 40:
+        c.move_to(x0, y)
+        c.line_to(x0 + KALE["w"] + 20, y)
+        c.stroke()
+        xx = x0 + (34 if r % 2 else 0)
+        while xx < x0 + KALE["w"] + 20:
+            c.move_to(xx, y)
+            c.line_to(xx, y - 38)
+            c.stroke()
+            xx += 68
+        y -= 38
+        r += 1
+    # kule kenar gölgesi
+    for xa in (KALE["x"] - KALE["w"] / 2 + KALE["kw"], KALE["x"] + KALE["w"] / 2 - KALE["kw"]):
+        c.set_source_rgba(0, 0, 0, 0.35)
+        c.rectangle(xa - 6, ZEMIN - KALE["hw"], 12, KALE["hw"])
+        c.fill()
+    c.restore()
+    # kapı kemeri + mazgallar
+    gx, gw, gh = KALE["x"], 110, 170
+    c.move_to(gx - gw / 2, ZEMIN)
+    c.line_to(gx - gw / 2, ZEMIN - gh + gw / 2)
+    c.arc(gx, ZEMIN - gh + gw / 2, gw / 2, math.pi, 0)
+    c.line_to(gx + gw / 2, ZEMIN)
+    c.close_path()
+    c.set_source_rgb(0.02, 0.02, 0.03)
+    c.fill_preserve()
+    c.set_source_rgba(0.85, 0.88, 0.95, 0.8)
+    c.set_line_width(3)
+    c.stroke()
+    for xa in (KALE["x"] - KALE["w"] / 2 + KALE["kw"] / 2, KALE["x"] + KALE["w"] / 2 - KALE["kw"] / 2):
+        for yy in (ZEMIN - 300, ZEMIN - 440):
+            c.rectangle(xa - 8, yy, 16, 44)
+            c.set_source_rgb(0.02, 0.02, 0.03)
+            c.fill()
+    # parlak kontur
+    _kale_yol(c)
+    c.set_source_rgba(0.88, 0.91, 0.98, 0.95)
+    c.set_line_width(4)
+    c.stroke()
+    c.restore()
+    # yükselen kenarda ışık çizgisi (inşa sürerken)
+    if u < 0.999 and deger_t(n["ilerle"], t + 0.05) > u + 1e-4:
+        c.set_source_rgba(1, 0.95, 0.8, 0.7)
+        c.set_line_width(3)
+        xa = KALE["x"] - KALE["w"] / 2
+        c.move_to(xa, ytop)
+        c.line_to(xa + KALE["w"], ytop)
+        c.stroke()
+
+
+def kucuk_tas(c, x, y, r, rot, a=1.0):
+    c.save()
+    c.translate(x, y)
+    c.rotate(rot)
+    c.move_to(r, 0)
+    for i in range(1, 7):
+        aa = i / 7 * 2 * math.pi
+        rr = r * (0.8 + 0.25 * math.sin(i * 2.7))
+        c.line_to(math.cos(aa) * rr, math.sin(aa) * rr * 0.8)
+    c.close_path()
+    c.set_source_rgba(0.50, 0.52, 0.60, a)
+    c.fill_preserve()
+    c.set_source_rgba(0.88, 0.90, 0.96, a)
+    c.set_line_width(2.5)
+    c.stroke()
+    c.restore()
+
+
+def atis_konum(at, t):
+    """atış: {t, s(süre), x0,y0,x1,y1, r, yay, kaybol?, sek?:[sure,x2,y2]} -> (x,y,durum)"""
+    t0, s = at["t"], at["s"]
+    if t < t0:
+        return None
+    if t < t0 + s:
+        u = (t - t0) / s
+        x = lerp(at["x0"], at["x1"], u)
+        y = lerp(at["y0"], at["y1"], u) - at.get("yay", 260) * 4 * u * (1 - u)
+        return x, y, "ucus", u
+    sek = at.get("sek")
+    if sek:
+        if t < t0 + s + sek[0]:
+            u = (t - t0 - s) / sek[0]
+            x = lerp(at["x1"], sek[1], u)
+            y = lerp(at["y1"], sek[2], u) - 220 * 4 * u * (1 - u)
+            return x, y, "ucus", u
+        return None
+    if at.get("carp"):
+        return None
+    if at.get("kaybol") is not None and t >= at["kaybol"]:
+        return None
+    return at["x1"], at["y1"], "yerde", 1.0
+
+
+def atis_ciz(c, ep, t):
+    for at in ep.get("atislar", []):
+        k = atis_konum(at, t)
+        r = at.get("r", 16)
+        if k is None:
+            # çarpma kıvılcımı
+            tc = at["t"] + at["s"]
+            if at.get("carp") and tc <= t < tc + 0.35:
+                u = (t - tc) / 0.35
+                c.set_source_rgba(1, 0.95, 0.8, 1 - u)
+                c.set_line_width(3)
+                for i in range(6):
+                    aa = i / 6 * 2 * math.pi + 0.3
+                    c.move_to(at["x1"] + math.cos(aa) * 10 * (1 + 3 * u), at["y1"] + math.sin(aa) * 10 * (1 + 3 * u))
+                    c.line_to(at["x1"] + math.cos(aa) * 22 * (1 + 3 * u), at["y1"] + math.sin(aa) * 22 * (1 + 3 * u))
+                    c.stroke()
+            continue
+        x, y, durum, u = k
+        if durum == "ucus":
+            kucuk_tas(c, x, y, r, (t - at["t"]) * 9)
+        else:
+            a = 1.0
+            if at.get("kaybol") is not None:
+                a = 1 - ease((t - (at["kaybol"] - 0.25)) / 0.25)
+            kucuk_tas(c, x, y - r * 0.7, r, at["x1"] * 0.1, a)
+
+
+def kalabalik_ciz(c, ep, t):
+    k = ep.get("kalabalik")
+    if not k:
+        return
+    vucut = tuple(k.get("vucut", (0.36, 0.37, 0.43)))
+    for i, (x, olc) in enumerate(k["kisiler"]):
+        s = olc * 1.45
+        # atış animasyonu: bu kişinin en yakın atışı
+        pz = poz_dur(t + i)
+        yuz = "kizgin"
+        firl = [a["t"] for a in ep.get("atislar", []) if a.get("kim") == i]
+        for ta in firl:
+            d = t - ta
+            if -0.45 <= d < 0:          # geri çekme
+                w = ease((d + 0.45) / 0.45)
+                pz = poz_taban(torso=lerp(4, -8, w), ua_f=lerp(-8, 200, w), fa_f=lerp(10, 230, w), ua_b=-30, fa_b=-20)
+            elif 0 <= d < 0.5:          # fırlatma
+                w = ease(d / 0.18) * (1 - ease((d - 0.25) / 0.25))
+                pz = poz_taban(torso=lerp(4, 16, w), ua_f=lerp(-8, 95, w), fa_f=lerp(10, 80, w), ua_b=-30, fa_b=-20)
+        rot = 0.0
+        if t >= k.get("sok", 999):
+            yuz = "sasirmis"
+            w = ease((t - k["sok"]) / 0.5)
+            pz = poz_taban(torso=-4 * w, ua_f=lerp(-8, 30, w), fa_f=lerp(10, -40, w), ua_b=lerp(8, -30, w), fa_b=lerp(18, 40, w))
+        dus = k.get("dus")
+        if dus and dus[0] == i and t >= dus[1]:
+            w = ease((t - dus[1]) / 0.45)
+            rot = -78 * w
+            yuz = "uyku" if w > 0.9 else "sasirmis"
+            pz = poz_cok(0)
+        arka = olc < 0.65
+        vc = tuple(v * 0.72 for v in vucut) if arka else vucut
+        kisi(c, x, ZEMIN - (38 if arka else 0), s, pz, yuz=yuz, skarf=(0.24, 0.25, 0.30), yon=1, vucut=vc, rot=rot)
+
+
+def gunes_ciz(c, ep, t, n):
+    a = ease((t - n["t"]) / 1.6)
+    if a <= 0:
+        return
+    x, y = n["x"], n["y"]
+    g = cairo.RadialGradient(x, y, 0, x, y, 760)
+    g.add_color_stop_rgba(0, 1.0, 0.86, 0.55, 0.85 * a)
+    g.add_color_stop_rgba(0.18, 1.0, 0.70, 0.35, 0.45 * a)
+    g.add_color_stop_rgba(1, 0.6, 0.25, 0.10, 0.0)
+    c.set_source(g)
+    c.rectangle(0, 0, W, ZEMIN)
+    c.fill()
+    c.set_source_rgba(1, 0.93, 0.75, a)
+    c.arc(x, y + (1 - a) * 80, 110, 0, 2 * math.pi)
+    c.fill()
 
 
 def isik_ciz(c, ep, t):
@@ -466,12 +714,17 @@ def kor_ciz(c, ep, t):
         c.fill()
 
 
+_EP = [None]
+
+
 def sahne(c, ep, t):
+    _EP[0] = ep
     isik_ciz(c, ep, t)
     konum = {}
     for ad, o in ep["oyuncular"].items():
         konum[ad] = uret_konum(o, t)
     nesne_ciz(c, ep, t, konum)
+    kalabalik_ciz(c, ep, t)
     for ad, o in ep["oyuncular"].items():
         g = o.get("gor", [0, 999])
         if not (g[0] <= t < g[1]):
@@ -503,6 +756,7 @@ def sahne(c, ep, t):
             c.fill()
         else:
             oyuncu_ciz(c, ad, o, t)
+    atis_ciz(c, ep, t)
 
 
 def uret_konum(o, t):
