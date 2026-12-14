@@ -84,6 +84,14 @@ def cmd_pick_prepare(_):
         set_output("rest", " ".join(forced[1:]))
         return
     ready = ready_ids()
+    if saat_kapisi.slotlar() == [OZEL_SLOT]:  # yalnız 21:00 kaldı: sadece 21:00 videoları hazırlanır
+        for path, ep in queue():
+            if ep.get("slot") == OZEL_SLOT and ep["id"] not in ready:
+                set_output("id", ep["id"])
+                set_output("path", path)
+                return
+        set_output("id", "")
+        return
     ahead = int(os.environ.get("AHEAD", "4"))  # 14 Kasım: günde 3 paylaşım -> 2 günlük stok
     q = queue()
     for path, ep in q:  # 21:00 bölümleri stok sayısına bakılmadan hazırlanır
