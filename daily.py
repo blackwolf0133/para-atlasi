@@ -190,14 +190,27 @@ def tr_baslik(s):
 
 # Instagram Aralık 2025'ten beri gönderi/Reel başına EN FAZLA 5 etiket kabul ediyor.
 # Dağılım: 2 konu etiketi (bölümden) + 2 çöp adam/anime viral etiketi + 1 genel (#keşfet).
-STIL_ETIKET = ["#çöpadam", "#anime"]
-GENEL_ETIKET = ["#keşfet"]
+STIL_ETIKET = ["#çöpadam", "#animasyon"]
+GENEL_ETIKET = []
+
+GENEL_ETIKETLER = {"#keşfet", "#kesfet", "#keşfetteyiz", "#keşfetbeniöneçıkar", "#viral", "#fyp", "#foryou", "#foryoupage", "#explore",
+                   "#explorepage", "#reels", "#reel", "#instagood", "#trend"}
+
+
+def konu_etiketleri(etiketler):
+    """Genel (erişime katkısı olmayan) etiketleri at, tekrarları sil, en çok 5 konu etiketi bırak (16 Aralık keşfet kuralları)."""
+    out = []
+    for h in etiketler:
+        if h.lower() in GENEL_ETIKETLER or h.lower() in [x.lower() for x in out]:
+            continue
+        out.append(h)
+    return out[:5]
 
 
 def etiketler(ep):
     """En çok 5 etiket, tekrarsız: konu(2) + stil(2) + genel(1); eksik kalırsa konu etiketleriyle doldurulur."""
     if ep.get("etiket_sabit"):
-        return " ".join(ep.get("hashtags", [])[:5])
+        return " ".join(konu_etiketleri(ep.get("hashtags", [])))
     out = []
 
     def ekle(h):
@@ -207,12 +220,12 @@ def etiketler(ep):
     konu = list(ep.get("hashtags", []))
     for h in konu[:2] + STIL_ETIKET + GENEL_ETIKET + konu[2:]:
         ekle(h)
-    return " ".join(out[:5])
+    return " ".join(konu_etiketleri(out))
 
 
 def caption(ep):
     if ep.get("slot") == OZEL_SLOT and not ep.get("hashtags"):  # 21:00 videoları etiketsiz çıkmasın
-        ep = {**ep, "hashtags": ['#facts', '#lifelessons', '#viral', '#reels', '#keşfet'], "etiket_sabit": True}
+        ep = {**ep, "hashtags": ['#facts', '#lifelessons', '#motivation', '#mindset', '#stickman'], "etiket_sabit": True}
     ek = "\n\nBunu görmesi gereken birine gönder 👇"
     return f"{ep['caption']}{ek}\n\n{ep.get('not', AI_NOTE)}\n\n{etiketler(ep)}"
 

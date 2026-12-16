@@ -40,3 +40,30 @@ Kullanıcı kararı: bundan sonraki TÜM "gece" bölümleri katmanlı kompozisyo
 - Oyuncuda `"belir": [t0,t1]` ile figür aşağıdan yukarı ışık çizgisiyle belirir.
 - Konuya göre katman seç: yürüme/umut -> ay+şehir+dağ; yalnızlık -> yıldız+dağ+ağaç; hepsi ZEMIN çizgisinin (y=1230) üstünde kalsın, üst yazı (y 290-420) boş kalsın.
 - Ses: ses2 müziği artık yumuşak uzun akorlarla çalar (sekizlik piyano arpeji "dit dit" gibi itici bulunduğu için kaldırıldı). Adım sesleri -16 dB civarı, `like_twinkle` gibi tiz tıngırtıları arka plana koyma.
+
+---
+
+## 16 Aralık: KEŞFET kuralları (ZORUNLU; instagram-agent-skill ve viral-hooks repolarından, MIT)
+
+Kaynaklar: github.com/Jakeschincariol/instagram-agent-skill (ig-reel, ig-caption, ig-viral, ig-audit), github.com/artemnovitckii/content-skills
+(viral-hooks), github.com/rediumvex/viral-hooks-skill. Kalıpları KENDİ cümlelerimizle Türkçeye uyarla; başka kanalın metnini kopyalama.
+
+**1. Kanca (ilk 2 sn):** Her bölüm için önce 3 FARKLI kalıpta kanca yaz (tezat, merak boşluğu, iddialı/ters köşe, ortak dert,
+"kimse söylemez", sayı/somut ayrıntı...), en güçlüsünü seç. Seçmeden önce üç "kanca katili"ne bak:
+- GECİKME: konu ilk 2 saniyede gelmiyor (selam, "bugün size...", tarih/yer ile başlamak). Konudan önceki her kelimeyi sil.
+- KARMAŞA: iki kez okunması gereken cümle. En çok 8-10 kelime, tek fikir, etken çatı, basit kelime.
+- ALAKASIZLIK: izleyici kendini göremiyor. "Ben/o" yerine mümkünse "sen"; izleyicinin zaten yaşadığı bir duyguya dokun.
+
+**2. Döngü (son cümle):** Son cümle ya da son kart, kancadaki bir kelimeyi/imgeyi tekrar etsin; video baştan başladığında kanca
+cevap gibi otursun (tekrar izlenme sinyali). Örn. kanca "Sana taş attılar." → son "Sana atılan taşlarla kaleni ör."
+
+**3. Açıklama (caption):** Video zaten kancayı taşıyor; açıklama ikinci bir kanca değil.
+- İlk satır (akışta "...devamı"ndan önce görünen ~125 karakter): kısa merak cümlesi ya da TEK çağrı. Selam, etiket ya da emoji ile başlama.
+- 1-2 kısa cümle içinde insanların Instagram aramasında yazacağı 2-3 ifade doğal cümle olarak geçsin (Instagram araması açıklama
+  metnini okur; etiketten daha değerli). Örn. "kısa ibretlik hikâye", "Nasreddin Hoca fıkrası", "çözülmemiş gizem", "motivasyon sözleri".
+- TEK çağrı (gönder / kaydet / takip et; ikisi birden değil). Link yok.
+- Etiket en çok 5, KONU etiketi. #keşfet #viral #fyp #foryou #explore #explorepage #reels gibi genel etiketler YASAK (robot bunları
+  zaten siler): Instagram'ın kendisi etiketlerin erişimi artırmadığını, yalnızca konu etiketi olduğunu söylüyor.
+
+**4. Kontrol:** Yazdıktan sonra kendine sor: (a) 1,5 sn'de durur muydum? (b) kanca tek okumada anlaşılıyor mu? (c) son cümle kancaya
+bağlanıyor mu? (d) açıklamada aranacak ifadeler var mı, tek çağrı mı? Biri "hayır" ise düzelt.
