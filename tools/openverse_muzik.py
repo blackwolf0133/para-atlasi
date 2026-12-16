@@ -15,9 +15,9 @@ API = "https://api.openverse.org/v1/audio/"
 UA = {"User-Agent": "kim-hakli-muzik/1.0 (github.com/blackwolf0133)"}
 
 
-def ara(sorgu, sayfa=1, boyut=40):
+def ara(sorgu, sayfa=1, boyut=20):   # anonim istekte en çok 20 (fazlası 401 verir)
     q = {"q": sorgu, "license_type": "commercial,modification", "category": "music",
-         "page_size": boyut, "page": sayfa, "mature": "false"}
+         "page_size": boyut, "page": sayfa}
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q), headers=UA)
     return json.load(urllib.request.urlopen(req, timeout=60))
 
@@ -32,7 +32,7 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.cikis, exist_ok=True)
     kunye, n = [], 0
-    for sayfa in (1, 2, 3):
+    for sayfa in (1, 2, 3, 4):
         try:
             res = ara(a.sorgu, sayfa)
         except Exception as e:                       # noqa: BLE001
