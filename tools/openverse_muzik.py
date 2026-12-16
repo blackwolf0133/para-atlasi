@@ -29,6 +29,7 @@ def main():
     ap.add_argument("--min", type=float, default=30)
     ap.add_argument("--max", type=float, default=240)
     ap.add_argument("--cikis", default="muzik_aday")
+    ap.add_argument("--sozlu", dest="enstrumantal", action="store_false", help="sözlü şarkıları da al")
     a = ap.parse_args()
     os.makedirs(a.cikis, exist_ok=True)
     kunye, n = [], 0
@@ -49,6 +50,11 @@ def main():
             if not url:
                 continue
             uz = (r.get("filetype") or os.path.splitext(urllib.parse.urlparse(url).path)[1].lstrip(".") or "mp3").lower()
+            uz = {"mp32": "mp3", "mpeg": "mp3"}.get(uz, uz)
+            etk = " ".join(t.get("name", "") for t in (r.get("tags") or [])).lower()
+            if a.enstrumantal and any(k in etk for k in ("vocal", "vocals", "singer", "song", "voice", "rap", "lyrics")) \
+                    and "instrumental" not in etk:
+                continue
             ad = f"{n + 1:02d}_" + re.sub(r"[^a-z0-9]+", "_", (r.get("title") or "parca").lower())[:40].strip("_") + "." + uz
             try:
                 req = urllib.request.Request(url, headers=UA)
