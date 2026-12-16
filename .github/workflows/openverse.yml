@@ -1,0 +1,30 @@
+# Openverse'ten telifsiz müzik adayları indirir ve "openverse-<etiket>" sürümüne koyar (dinleyip seçmek için).
+name: Openverse müzik
+on:
+  workflow_dispatch:
+    inputs:
+      sorgu:
+        description: "Arama (İngilizce), ör. romantic piano"
+        required: true
+        default: "romantic piano"
+      adet:
+        description: "Kaç parça"
+        default: "6"
+      etiket:
+        description: "Sürüm etiketi eki"
+        default: "romantik"
+permissions:
+  contents: write
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/openverse_muzik.py "${{ inputs.sorgu }}" --adet ${{ inputs.adet }} --cikis muzik_aday
+      - name: Sürüme koy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="openverse-${{ inputs.etiket }}"
+          gh release delete "$T" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$T" muzik_aday/* --prerelease --title "Openverse adayları: ${{ inputs.sorgu }}" --notes "Lisanslar ve atıflar kunye.json içinde (CC BY/BY-SA atıf ister)."
