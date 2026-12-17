@@ -1,0 +1,344 @@
+{
+ "id": "133",
+ "stil": "gece",
+ "title": "Yazmadığın mesaj",
+ "duygu": "duygusal",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.8,
+   "AKLINA GELİYOR|AMA YAZMIYORSUN."
+  ],
+  [
+   4.1,
+   8.8,
+   "BİR ZAMANLAR|HER ŞEYİ ANLATIRDIN."
+  ],
+  [
+   9.4,
+   14.6,
+   "BELKİ O DA|SENİ BEKLİYOR."
+  ],
+  [
+   15.2,
+   20.8,
+   "İLK ADIMI|SEN AT."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 90,
+   "y0": 470,
+   "y1": 880,
+   "tohum": 91
+  },
+  {
+   "tur": "ay",
+   "derinlik": 0.0,
+   "ciz": [
+    0.3,
+    3.0
+   ],
+   "x": 540,
+   "y": 650,
+   "r": 90
+  },
+  {
+   "tur": "sehir",
+   "derinlik": 0.35,
+   "ciz": [
+    1.0,
+    4.8
+   ],
+   "y": 1160,
+   "hmin": 70,
+   "hmax": 220,
+   "kayma": 6,
+   "tohum": 57
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.65,
+   "ciz": [
+    1.8,
+    4.2
+   ],
+   "y": 1205,
+   "amp": 70,
+   "kayma": 8,
+   "tohum": 73
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "a": {
+   "renk": "a",
+   "belir": [
+    0.3,
+    1.8
+   ],
+   "iz": [
+    [
+     0,
+     9.4,
+     "otur",
+     220,
+     220,
+     "uzgun",
+     -1
+    ],
+    [
+     9.4,
+     15.2,
+     "otur",
+     220,
+     220,
+     "dusunuyor",
+     1
+    ],
+    [
+     15.2,
+     16.2,
+     "dur",
+     220,
+     220,
+     "duz",
+     1
+    ],
+    [
+     16.2,
+     19.4,
+     "yuru",
+     220,
+     480,
+     "gulumse",
+     1
+    ],
+    [
+     19.4,
+     21,
+     "saril",
+     480,
+     480,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "b",
+   "belir": [
+    0.3,
+    1.8
+   ],
+   "iz": [
+    [
+     0,
+     12.0,
+     "otur",
+     860,
+     860,
+     "uzgun",
+     1
+    ],
+    [
+     12.0,
+     17.2,
+     "otur",
+     860,
+     860,
+     "dusunuyor",
+     -1
+    ],
+    [
+     17.2,
+     17.8,
+     "dur",
+     860,
+     860,
+     "sasirmis",
+     -1
+    ],
+    [
+     17.8,
+     19.4,
+     "yuru",
+     860,
+     604,
+     "gulumse",
+     -1
+    ],
+    [
+     19.4,
+     21,
+     "saril",
+     604,
+     604,
+     "sevinc",
+     -1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   9,
+   1.0,
+   1.04,
+   540
+  ],
+  [
+   9,
+   15,
+   1.04,
+   1.0,
+   540
+  ],
+  [
+   15,
+   21,
+   1.0,
+   1.1,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   16.3,
+   "step_stone",
+   -17
+  ],
+  [
+   17.15,
+   "step_stone",
+   -17
+  ],
+  [
+   18.0,
+   "step_stone",
+   -17
+  ],
+  [
+   18.85,
+   "step_stone",
+   -17
+  ],
+  [
+   15.2,
+   "cloth_rustle",
+   -10
+  ],
+  [
+   19.4,
+   "success_triad",
+   -10
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 60,
+  "bolumler": [
+   [
+    0,
+    9.4,
+    "minor",
+    0.35
+   ],
+   [
+    9.4,
+    15.2,
+    "minor",
+    0.25
+   ],
+   [
+    15.2,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Aklına ",
+     "n"
+    ],
+    [
+     "geliyorsa",
+     "a"
+    ]
+   ],
+   [
+    [
+     "sebebi var.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Bekleme, ",
+     "n"
+    ],
+    [
+     "yaz.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Arada aklına düşen eski bir arkadaş vardır. Dostluk ve arkadaşlık sözleri arayanlara: ilk adımı atmak çoğu zaman yeter.",
+ "hashtags": [
+  "#dostluk",
+  "#arkadaşlık",
+  "#özlem"
+ ],
+ "nesneler": [
+  {
+   "tur": "sandalye",
+   "x": 220,
+   "gor": [
+    0,
+    15.2
+   ]
+  },
+  {
+   "tur": "sandalye",
+   "x": 860,
+   "gor": [
+    0,
+    17.2
+   ]
+  },
+  {
+   "tur": "kalp",
+   "x": 542,
+   "y": 760,
+   "gor": [
+    19.6,
+    30
+   ]
+  }
+ ]
+}

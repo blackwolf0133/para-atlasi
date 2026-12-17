@@ -1,0 +1,273 @@
+{
+ "id": "126",
+ "title": "Hep tamam diyen mi, sırası var diyen mi?",
+ "duygu": "dusunceli",
+ "kanca": [
+  "Her işe “tamam” dersen",
+  "sana vakit kalmaz."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 60,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "HEP TAMAM",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.4
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.4,
+     8.8
+    ],
+    "poz": "it",
+    "p": [
+     0.3,
+     0.42
+    ],
+    "yuz": "gulumse",
+    "balon": "Tabii, hallederim"
+   },
+   {
+    "t": [
+     8.8,
+     11.8
+    ],
+    "poz": "it",
+    "p": [
+     0.42,
+     0.48
+    ],
+    "yuz": "kizgin"
+   },
+   {
+    "t": [
+     11.8,
+     14.5
+    ],
+    "poz": "cok",
+    "p": [
+     0.48,
+     0.48
+    ],
+    "yuz": "uzgun",
+    "balon": "Benimki kaldı"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.48,
+     0.48
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "KENDİ İŞİ",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     5.4,
+     25
+    ],
+    [
+     14.5,
+     30
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "SIRASI VAR",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.4
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.3
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     5.4,
+     8.8
+    ],
+    "poz": "dur",
+    "p": [
+     0.3,
+     0.3
+    ],
+    "yuz": "gulumse",
+    "balon": "Yarın bakabilirim"
+   },
+   {
+    "t": [
+     8.8,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.3,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "KENDİ İŞİ",
+   "son": "%",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     5.4,
+     25
+    ],
+    [
+     8.8,
+     40
+    ],
+    [
+     14.5,
+     100
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı masa. Aynı yoğunluk."
+  ],
+  [
+   3.0,
+   5.4,
+   "İkisinden de yardım istendi."
+  ],
+  [
+   5.8,
+   8.8,
+   "Biri hemen yüklendi.|Biri zaman verdi."
+  ],
+  [
+   9.2,
+   11.6,
+   "Yükler üst üste bindi."
+  ],
+  [
+   12.0,
+   14.3,
+   "Kendi işine sıra gelmedi."
+  ],
+  [
+   14.8,
+   18.0,
+   "60. gün."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Herkese ",
+     "n"
+    ],
+    [
+     "“tamam”",
+     "a"
+    ]
+   ],
+   [
+    [
+     "diyen yetişemez.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "“Sırası var” ",
+     "b"
+    ]
+   ],
+   [
+    [
+     "diyen bitirir.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Herkese yetişeyim derken kendi işi hep sona kaldı. Sınır koymak, iş hayatında en zor öğrenilen hayat derslerinden biri.",
+ "hashtags": [
+  "#işhayatı",
+  "#sınırkoymak",
+  "#kariyer"
+ ]
+}

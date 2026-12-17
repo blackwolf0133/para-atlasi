@@ -1,0 +1,400 @@
+{
+ "id": "131",
+ "stil": "gece",
+ "title": "Herkesin yükünü taşıyan",
+ "duygu": "duygusal",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.8,
+   "HERKESİN YÜKÜNÜ|SEN TAŞIYORSUN."
+  ],
+  [
+   4.1,
+   8.8,
+   "BİRİ DAHA BIRAKTI.|SEN YİNE SUSTUN."
+  ],
+  [
+   9.4,
+   14.6,
+   "PEKİ SEN YORULUNCA|KİM TAŞIYACAK?"
+  ],
+  [
+   15.2,
+   20.8,
+   "BİRAZINI BIRAK.|DÜNYA YIKILMAZ."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 80,
+   "y0": 470,
+   "y1": 880,
+   "tohum": 71
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.15,
+   "ciz": [
+    0.6,
+    3.4
+   ],
+   "y": 1030,
+   "amp": 170,
+   "kayma": 3,
+   "tohum": 52
+  },
+  {
+   "tur": "dag",
+   "derinlik": 0.6,
+   "ciz": [
+    1.8,
+    4.2
+   ],
+   "y": 1200,
+   "amp": 90,
+   "kayma": 9,
+   "tohum": 53
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "a": {
+   "renk": "b",
+   "belir": [
+    0.3,
+    1.5
+   ],
+   "iz": [
+    [
+     0,
+     1.6,
+     "dur",
+     190,
+     190,
+     "duz",
+     1
+    ],
+    [
+     1.6,
+     4.1,
+     "it",
+     190,
+     270,
+     "duz",
+     1
+    ],
+    [
+     4.1,
+     6.0,
+     "dur",
+     270,
+     270,
+     "sasirmis",
+     1
+    ],
+    [
+     6.0,
+     8.8,
+     "it",
+     270,
+     340,
+     "kizgin",
+     1
+    ],
+    [
+     8.8,
+     12.2,
+     "cok",
+     340,
+     340,
+     "uzgun",
+     1
+    ],
+    [
+     12.2,
+     15.0,
+     "otur",
+     340,
+     340,
+     "uzgun",
+     1
+    ],
+    [
+     15.0,
+     16.2,
+     "dur",
+     340,
+     340,
+     "dusunuyor",
+     1
+    ],
+    [
+     16.2,
+     19.4,
+     "yuru",
+     340,
+     850,
+     "gulumse",
+     1
+    ],
+    [
+     19.4,
+     21,
+     "sev",
+     850,
+     850,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "b": {
+   "renk": "n",
+   "olcek": 0.75,
+   "gor": [
+    2.6,
+    6.4
+   ],
+   "iz": [
+    [
+     0,
+     2.6,
+     "dur",
+     950,
+     950,
+     "duz",
+     -1
+    ],
+    [
+     2.6,
+     4.1,
+     "it",
+     950,
+     640,
+     "duz",
+     -1
+    ],
+    [
+     4.1,
+     6.4,
+     "yuru",
+     640,
+     1150,
+     "gulumse",
+     1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   9,
+   1.0,
+   1.06,
+   540
+  ],
+  [
+   9,
+   15,
+   1.06,
+   1.12,
+   400
+  ],
+  [
+   15,
+   21,
+   1.12,
+   1.0,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   1.8,
+   "step_stone",
+   -17
+  ],
+  [
+   2.65,
+   "step_stone",
+   -17
+  ],
+  [
+   3.5,
+   "step_stone",
+   -17
+  ],
+  [
+   16.4,
+   "step_stone",
+   -17
+  ],
+  [
+   17.25,
+   "step_stone",
+   -17
+  ],
+  [
+   18.1,
+   "step_stone",
+   -17
+  ],
+  [
+   18.95,
+   "step_stone",
+   -17
+  ],
+  [
+   4.1,
+   "hit_drop",
+   -12
+  ],
+  [
+   8.8,
+   "cloth_rustle",
+   -10
+  ],
+  [
+   15.8,
+   "rise_air",
+   -14
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 60,
+  "bolumler": [
+   [
+    0,
+    9,
+    "minor",
+    0.35
+   ],
+   [
+    9,
+    15,
+    "minor",
+    0.2
+   ],
+   [
+    15,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Herkesin ",
+     "n"
+    ],
+    [
+     "yükü",
+     "a"
+    ]
+   ],
+   [
+    [
+     "senin değil.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Kendine de ",
+     "n"
+    ]
+   ],
+   [
+    [
+     "yer aç.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "Herkese yetişirken en çok kendini yoruyorsun. Yorgunluk ve sınır koymak üzerine duygusal bir motivasyon sözü.",
+ "hashtags": [
+  "#yorgunluk",
+  "#kendinedeğerver",
+  "#motivasyon"
+ ],
+ "nesneler": [
+  {
+   "tur": "tas",
+   "x": [
+    [
+     0,
+     330
+    ],
+    [
+     1.6,
+     330
+    ],
+    [
+     4.1,
+     410
+    ]
+   ],
+   "r": 58,
+   "gor": [
+    0,
+    4.1
+   ]
+  },
+  {
+   "tur": "tas",
+   "x": [
+    [
+     4.1,
+     420
+    ],
+    [
+     6.0,
+     420
+    ],
+    [
+     8.8,
+     490
+    ]
+   ],
+   "r": 92,
+   "gor": [
+    4.1,
+    30
+   ]
+  },
+  {
+   "tur": "sandalye",
+   "x": 340,
+   "gor": [
+    12.2,
+    15.0
+   ]
+  }
+ ]
+}

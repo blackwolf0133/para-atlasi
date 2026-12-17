@@ -1,0 +1,254 @@
+{
+ "id": "128",
+ "title": "Soran mı, biliyormuş gibi yapan mı?",
+ "duygu": "motivasyon",
+ "kanca": [
+  "Sormaya utanırsan",
+  "geride kalırsın."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "AY",
+  "bas": 1,
+  "son": 12,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "SORAN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.4
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "sasirmis",
+    "balon": "Bunu bilmiyorum"
+   },
+   {
+    "t": [
+     6.4,
+     10.6
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.45
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Bir daha anlatır mısın?"
+   },
+   {
+    "t": [
+     10.6,
+     14.5
+    ],
+    "poz": "kos",
+    "p": [
+     0.45,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "ÖĞRENDİĞİ İŞ",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.4,
+     1
+    ],
+    [
+     10.6,
+     8
+    ],
+    [
+     14.5,
+     24
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "BİLİR GİBİ",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.4
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.45
+    ],
+    "yuz": "sevinc",
+    "balon": "Biliyorum ben!"
+   },
+   {
+    "t": [
+     6.4,
+     7.8
+    ],
+    "poz": "dus",
+    "p": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "t": [
+     7.8,
+     11.4
+    ],
+    "poz": "it",
+    "p": [
+     0.45,
+     0.55
+    ],
+    "yuz": "kizgin",
+    "balon": "Belli etmeyeyim"
+   },
+   {
+    "t": [
+     11.4,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.55,
+     0.55
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "ÖĞRENDİĞİ İŞ",
+   "anahtar": [
+    [
+     2.8,
+     0
+    ],
+    [
+     6.4,
+     4
+    ],
+    [
+     14.5,
+     5
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı iş. Aynı ilk gün."
+  ],
+  [
+   3.0,
+   6.3,
+   "Biri bilmediğini söyledi.|Biri başını salladı."
+  ],
+  [
+   6.8,
+   10.3,
+   "Hızlı başlayan tökezledi."
+  ],
+  [
+   10.8,
+   14.3,
+   "Soran artık tek başına|yapabiliyor."
+  ],
+  [
+   14.8,
+   18.0,
+   "12. ay."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Sormak ",
+     "a"
+    ],
+    [
+     "bir an",
+     "n"
+    ]
+   ],
+   [
+    [
+     "utandırır.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Sormamak ",
+     "b"
+    ]
+   ],
+   [
+    [
+     "geride bırakır.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "İşe yeni başlayan iki kişi. Biri bilmediğini söylemekten çekinmedi, biri biliyormuş gibi yaptı. İş hayatı ve özgüven üzerine küçük bir ders.",
+ "hashtags": [
+  "#işhayatı",
+  "#öğrenmek",
+  "#özgüven"
+ ]
+}

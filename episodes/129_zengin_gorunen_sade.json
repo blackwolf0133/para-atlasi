@@ -1,0 +1,266 @@
+{
+ "id": "129",
+ "title": "Zengin görünen mi, sade yaşayan mı?",
+ "duygu": "dusunceli",
+ "kanca": [
+  "Zengin görünmek",
+  "sana pahalıya patlar."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "YIL",
+  "bas": 1,
+  "son": 5,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "GÖSTEREN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     5.6
+    ],
+    "poz": "kos",
+    "p": [
+     0,
+     0.4
+    ],
+    "yuz": "sevinc",
+    "balon": "Yeni araba!"
+   },
+   {
+    "t": [
+     5.6,
+     8.2
+    ],
+    "poz": "sev",
+    "p": [
+     0.4,
+     0.4
+    ],
+    "yuz": "sevinc"
+   },
+   {
+    "t": [
+     8.2,
+     11.6
+    ],
+    "poz": "it",
+    "p": [
+     0.4,
+     0.52
+    ],
+    "yuz": "kizgin",
+    "balon": "Ödemesi ağırmış"
+   },
+   {
+    "t": [
+     11.6,
+     13.0
+    ],
+    "poz": "dus",
+    "p": [
+     0.52,
+     0.52
+    ]
+   },
+   {
+    "t": [
+     13.0,
+     30
+    ],
+    "poz": "otur",
+    "p": [
+     0.52,
+     0.52
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "BİRİKEN",
+   "on": "₺",
+   "anahtar": [
+    [
+     2.8,
+     20000
+    ],
+    [
+     5.6,
+     6000
+    ],
+    [
+     8.2,
+     1500
+    ],
+    [
+     14.5,
+     0
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "SADE YAŞAYAN",
+  "kutla": true,
+  "para_yigini": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     8.2
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.45
+    ],
+    "yuz": "gulumse",
+    "balon": "Eskisi iş görüyor"
+   },
+   {
+    "t": [
+     8.2,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.45,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "BİRİKEN",
+   "on": "₺",
+   "maks": 240000,
+   "anahtar": [
+    [
+     2.8,
+     20000
+    ],
+    [
+     8.2,
+     95000
+    ],
+    [
+     14.5,
+     240000
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı zam. İki farklı plan."
+  ],
+  [
+   3.0,
+   5.6,
+   "Biri herkese göstermek istedi."
+  ],
+  [
+   5.9,
+   8.2,
+   "Alkış kısa sürdü."
+  ],
+  [
+   8.6,
+   11.6,
+   "Taksit her ay geldi."
+  ],
+  [
+   11.9,
+   14.3,
+   "Diğeri sessizce biriktirdi."
+  ],
+  [
+   14.8,
+   18.0,
+   "5. yıl."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Zengin ",
+     "a"
+    ],
+    [
+     "görünmek",
+     "n"
+    ]
+   ],
+   [
+    [
+     "para götürür.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Sade ",
+     "b"
+    ],
+    [
+     "yaşamak",
+     "n"
+    ]
+   ],
+   [
+    [
+     "huzur getirir.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı zam, iki farklı plan. Biri gösteriş yaptı, biri sessizce biriktirdi. Para yönetimi ve sade yaşam üzerine hayat dersi.",
+ "hashtags": [
+  "#birikim",
+  "#sadeyaşam",
+  "#para"
+ ]
+}

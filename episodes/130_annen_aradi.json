@@ -1,0 +1,396 @@
+{
+ "id": "130",
+ "stil": "gece",
+ "title": "Sonra dediğin telefon",
+ "duygu": "sevgi",
+ "sure": 27.0,
+ "ust": [
+  [
+   0.4,
+   3.8,
+   "ANNEN ARADI.|SEN “SONRA” DEDİN."
+  ],
+  [
+   4.1,
+   8.8,
+   "SORACAĞI BELLİYDİ:|“YEDİN Mİ?”"
+  ],
+  [
+   9.4,
+   14.6,
+   "AMA ASIL MERAKI|İYİ OLUP OLMADIĞIN."
+  ],
+  [
+   15.2,
+   20.8,
+   "BU AKŞAM|SEN ONU ARA."
+  ]
+ ],
+ "katman": [
+  {
+   "tur": "yildiz",
+   "derinlik": 0.0,
+   "ciz": [
+    0.2,
+    2.5
+   ],
+   "n": 70,
+   "y0": 470,
+   "y1": 820,
+   "tohum": 61
+  },
+  {
+   "tur": "ay",
+   "derinlik": 0.0,
+   "ciz": [
+    0.3,
+    3.0
+   ],
+   "x": 820,
+   "y": 610,
+   "r": 75
+  },
+  {
+   "tur": "sehir",
+   "derinlik": 0.4,
+   "ciz": [
+    1.0,
+    4.8
+   ],
+   "y": 1160,
+   "hmin": 60,
+   "hmax": 240,
+   "kayma": 6,
+   "tohum": 44
+  },
+  {
+   "tur": "agac",
+   "derinlik": 0.95,
+   "ciz": [
+    2.4,
+    5.2
+   ],
+   "y": 1230,
+   "x": [
+    1020
+   ],
+   "uz": 170,
+   "kayma": 0,
+   "tohum": 9
+  }
+ ],
+ "kor": 16,
+ "oyuncular": {
+  "anne": {
+   "renk": "g",
+   "olcek": 0.92,
+   "belir": [
+    0.3,
+    1.8
+   ],
+   "iz": [
+    [
+     0,
+     15.6,
+     "otur",
+     260,
+     260,
+     "uzgun",
+     1
+    ],
+    [
+     15.6,
+     19.2,
+     "dur",
+     260,
+     260,
+     "sasirmis",
+     1
+    ],
+    [
+     19.2,
+     21,
+     "saril",
+     300,
+     300,
+     "sevinc",
+     1
+    ]
+   ]
+  },
+  "cocuk": {
+   "renk": "b",
+   "belir": [
+    0.3,
+    1.8
+   ],
+   "iz": [
+    [
+     0,
+     3.8,
+     "dur",
+     860,
+     860,
+     "duz",
+     -1
+    ],
+    [
+     3.8,
+     6.3,
+     "yuru",
+     860,
+     690,
+     "duz",
+     -1
+    ],
+    [
+     6.3,
+     8.8,
+     "yuru",
+     690,
+     870,
+     "duz",
+     1
+    ],
+    [
+     8.8,
+     11.2,
+     "dur",
+     870,
+     870,
+     "dusunuyor",
+     -1
+    ],
+    [
+     11.2,
+     14.6,
+     "otur",
+     870,
+     870,
+     "uzgun",
+     -1
+    ],
+    [
+     14.6,
+     15.6,
+     "dur",
+     870,
+     870,
+     "sasirmis",
+     -1
+    ],
+    [
+     15.6,
+     19.2,
+     "yuru",
+     870,
+     422,
+     "gulumse",
+     -1
+    ],
+    [
+     19.2,
+     21,
+     "saril",
+     422,
+     422,
+     "sevinc",
+     -1
+    ]
+   ]
+  }
+ },
+ "kamera": [
+  [
+   0,
+   9,
+   1.0,
+   1.04,
+   540
+  ],
+  [
+   9,
+   15,
+   1.04,
+   1.08,
+   540
+  ],
+  [
+   15,
+   21,
+   1.08,
+   1.0,
+   540
+  ]
+ ],
+ "sfx": [
+  [
+   1.0,
+   "tick_glass",
+   -12
+  ],
+  [
+   1.6,
+   "tick_glass",
+   -12
+  ],
+  [
+   4.0,
+   "step_stone",
+   -17
+  ],
+  [
+   4.85,
+   "step_stone",
+   -17
+  ],
+  [
+   5.7,
+   "step_stone",
+   -17
+  ],
+  [
+   6.55,
+   "step_stone",
+   -17
+  ],
+  [
+   7.4,
+   "step_stone",
+   -17
+  ],
+  [
+   8.25,
+   "step_stone",
+   -17
+  ],
+  [
+   15.8,
+   "step_stone",
+   -17
+  ],
+  [
+   16.65,
+   "step_stone",
+   -17
+  ],
+  [
+   17.5,
+   "step_stone",
+   -17
+  ],
+  [
+   18.35,
+   "step_stone",
+   -17
+  ],
+  [
+   21.0,
+   "whoosh_soft",
+   -6
+  ],
+  [
+   21.6,
+   "notify_lift",
+   -9
+  ]
+ ],
+ "ses2": {
+  "bpm": 62,
+  "bolumler": [
+   [
+    0,
+    9,
+    "minor",
+    0.35
+   ],
+   [
+    9,
+    15.6,
+    "minor",
+    0.25
+   ],
+   [
+    15.6,
+    27,
+    "major",
+    0.85
+   ]
+  ],
+  "muzik_db": -6.5,
+  "sfx_db": -1.5
+ },
+ "son": {
+  "t": 21.0,
+  "satirlar": [
+   [
+    [
+     "Bir gün ",
+     "n"
+    ],
+    [
+     "“sonra”",
+     "a"
+    ]
+   ],
+   [
+    [
+     "çok geç olur.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Bugün ",
+     "n"
+    ],
+    [
+     "ara.",
+     "b"
+    ]
+   ]
+  ]
+ },
+ "caption": "“Sonra ararım” dediğin o telefon aslında bir “iyi misin” sorusuydu. Anne sevgisi ve aile ilişkileri üzerine küçük bir hatırlatma.",
+ "hashtags": [
+  "#anne",
+  "#aile",
+  "#annesevgisi"
+ ],
+ "nesneler": [
+  {
+   "tur": "sandalye",
+   "x": 260,
+   "gor": [
+    0,
+    15.6
+   ]
+  },
+  {
+   "tur": "masa",
+   "x": 440,
+   "w": 150,
+   "gor": [
+    0,
+    15.6
+   ]
+  },
+  {
+   "tur": "sandalye",
+   "x": 870,
+   "gor": [
+    11.2,
+    14.6
+   ]
+  },
+  {
+   "tur": "kalp",
+   "x": 362,
+   "y": 760,
+   "gor": [
+    19.4,
+    30
+   ]
+  }
+ ]
+}

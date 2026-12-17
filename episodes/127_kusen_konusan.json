@@ -1,0 +1,273 @@
+{
+ "id": "127",
+ "title": "Küsen mi, konuşan mı?",
+ "duygu": "duygusal",
+ "kanca": [
+  "Sen sustukça",
+  "o uzaklaşıyor."
+ ],
+ "sure": 27.0,
+ "sayac": {
+  "etiket": "GÜN",
+  "bas": 1,
+  "son": 30,
+  "t": [
+   2.8,
+   14.5
+  ]
+ },
+ "A": {
+  "ad": "SUSAN",
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.2
+    ],
+    "poz": "otur",
+    "p": [
+     0.12,
+     0.12
+    ],
+    "yuz": "kizgin",
+    "balon": "Anlasın kendisi"
+   },
+   {
+    "t": [
+     6.2,
+     9.6
+    ],
+    "poz": "dur",
+    "p": [
+     0.12,
+     0.12
+    ],
+    "yuz": "kizgin",
+    "balon": "Bir şey yok"
+   },
+   {
+    "t": [
+     9.6,
+     12.0
+    ],
+    "poz": "yuru",
+    "p": [
+     0.12,
+     0.05
+    ],
+    "yuz": "duz"
+   },
+   {
+    "t": [
+     12.0,
+     30
+    ],
+    "poz": "cok",
+    "p": [
+     0.05,
+     0.05
+    ],
+    "yuz": "uzgun"
+   }
+  ],
+  "deger": {
+   "etiket": "ARADAKİ MESAFE",
+   "son": " m",
+   "anahtar": [
+    [
+     2.8,
+     1
+    ],
+    [
+     6.2,
+     6
+    ],
+    [
+     9.6,
+     18
+    ],
+    [
+     14.5,
+     40
+    ]
+   ]
+  }
+ },
+ "B": {
+  "ad": "SÖYLEYEN",
+  "kutla": true,
+  "parca": [
+   {
+    "t": [
+     0,
+     2.8
+    ],
+    "poz": "dur",
+    "p": [
+     0,
+     0
+    ]
+   },
+   {
+    "t": [
+     2.8,
+     6.2
+    ],
+    "poz": "dusun",
+    "p": [
+     0,
+     0
+    ],
+    "yuz": "dusunuyor",
+    "balon": "Nasıl söylesem?"
+   },
+   {
+    "t": [
+     6.2,
+     9.6
+    ],
+    "poz": "yuru",
+    "p": [
+     0,
+     0.45
+    ],
+    "yuz": "duz",
+    "balon": "Buna kırıldım"
+   },
+   {
+    "t": [
+     9.6,
+     11.0
+    ],
+    "poz": "dur",
+    "p": [
+     0.45,
+     0.45
+    ],
+    "yuz": "sasirmis"
+   },
+   {
+    "t": [
+     11.0,
+     14.5
+    ],
+    "poz": "yuru",
+    "p": [
+     0.45,
+     1
+    ],
+    "yuz": "gulumse"
+   },
+   {
+    "t": [
+     14.5,
+     30
+    ],
+    "poz": "sev",
+    "p": [
+     1,
+     1
+    ]
+   }
+  ],
+  "deger": {
+   "etiket": "ARADAKİ MESAFE",
+   "son": " m",
+   "anahtar": [
+    [
+     2.8,
+     1
+    ],
+    [
+     6.2,
+     5
+    ],
+    [
+     9.6,
+     3
+    ],
+    [
+     14.5,
+     0
+    ]
+   ]
+  }
+ },
+ "alt": [
+  [
+   0.3,
+   2.6,
+   "Aynı kavga. Aynı akşam."
+  ],
+  [
+   3.0,
+   6.2,
+   "İkisi de kırıldı."
+  ],
+  [
+   6.6,
+   9.6,
+   "Biri içine attı.|Biri anlattı."
+  ],
+  [
+   10.0,
+   14.3,
+   "Sessizlik her gün|biraz daha büyüdü."
+  ],
+  [
+   14.8,
+   18.0,
+   "30. gün."
+  ]
+ ],
+ "son": {
+  "t": 18.4,
+  "satirlar": [
+   [
+    [
+     "Susmak ",
+     "a"
+    ],
+    [
+     "kavgayı",
+     "n"
+    ]
+   ],
+   [
+    [
+     "bitirmez.",
+     "n"
+    ]
+   ],
+   [
+    [
+     "Konuşmak ",
+     "b"
+    ]
+   ],
+   [
+    [
+     "yakınlaştırır.",
+     "n"
+    ]
+   ]
+  ]
+ },
+ "caption": "Aynı kavga, iki farklı akşam. Biri susup bekledi, biri neye kırıldığını anlattı. İlişki tavsiyesi arayan birine en sade hatırlatma.",
+ "hashtags": [
+  "#ilişki",
+  "#iletişim",
+  "#sevgi"
+ ]
+}
